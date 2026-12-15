@@ -10,7 +10,7 @@ import styles from './LoginPage.module.css';
 
 export function LoginPage() {
   const [role, setRole] = useState<'student' | 'head'>('student');
-  const [login, setLogin] = useState('');
+  const [identifier, setIdentifier] = useState(''); // логин или email
   const [password, setPassword] = useState('');
   const [error, setError] = useState('');
   const [loading, setLoading] = useState(false);
@@ -23,15 +23,19 @@ export function LoginPage() {
     setLoading(true);
     try {
       const endpoint = role === 'student' ? '/auth/login_student' : '/auth/login_head';
+      const payload = role === 'student'
+        ? { email: identifier, password }
+        : { login: identifier, password };
+
       const res = await fetchApi<TokenResponse>(endpoint, {
         method: 'POST',
-        body: JSON.stringify({ login, password }),
+        body: JSON.stringify(payload),
       });
 
-      const payload = JSON.parse(
+      const jwtPayload = JSON.parse(
         atob(res.access_token.split('.')[1].replace(/-/g, '+').replace(/_/g, '/'))
       );
-      const name = payload.name || payload.sub || login;
+      const name = jwtPayload.name || jwtPayload.sub || identifier;
       authLogin(res.access_token, role, name);
       navigate(role === 'student' ? '/student' : '/head');
     } catch (err: unknown) {
@@ -50,10 +54,11 @@ export function LoginPage() {
         <ToggleSwitch value={role} onChange={setRole} />
         <form onSubmit={handleSubmit} className={styles.form}>
           <Input
-            label="Логин"
-            id="login"
-            value={login}
-            onChange={e => setLogin(e.target.value)}
+            label={role === 'student' ? 'Email' : 'Логин'}
+            id="identifier"
+            type={role === 'student' ? 'email' : 'text'}
+            value={identifier}
+            onChange={e => setIdentifier(e.target.value)}
             required
           />
           <Input
