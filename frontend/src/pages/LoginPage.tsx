@@ -10,17 +10,20 @@ import styles from './LoginPage.module.css';
 
 export function LoginPage() {
   const [role, setRole] = useState<'student' | 'head'>('student');
-  const [identifier, setIdentifier] = useState(''); // логин или email
+  const [identifier, setIdentifier] = useState('');
   const [password, setPassword] = useState('');
   const [error, setError] = useState('');
   const [loading, setLoading] = useState(false);
   const { login: authLogin } = useAuth();
   const navigate = useNavigate();
 
-  const handleSubmit = async (e: FormEvent) => {
+  const handleSubmit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
+    e.stopPropagation();
+
     setError('');
     setLoading(true);
+
     try {
       const endpoint = role === 'student' ? '/auth/login_student' : '/auth/login_head';
       const payload = role === 'student'
@@ -52,11 +55,11 @@ export function LoginPage() {
         <h1 className={styles.title}>Excusio</h1>
         <p className={styles.subtitle}>Система объяснительных</p>
         <ToggleSwitch value={role} onChange={setRole} />
-        <form onSubmit={handleSubmit} className={styles.form}>
+        <form onSubmit={handleSubmit} className={styles.form} noValidate>
           <Input
-            label={role === 'student' ? 'Email' : 'Логин'}
+            label="Логин"
             id="identifier"
-            type={role === 'student' ? 'email' : 'text'}
+            type="text"
             value={identifier}
             onChange={e => setIdentifier(e.target.value)}
             required

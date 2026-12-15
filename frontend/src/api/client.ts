@@ -12,14 +12,21 @@ export async function fetchApi<T>(endpoint: string, options: RequestInit = {}): 
   const response = await fetch(`${BASE_URL}${endpoint}`, { ...options, headers });
 
   if (response.status === 401) {
-    localStorage.removeItem('token');
-    window.location.href = '/login';
-    throw new Error('Unauthorized');
+    let detail = 'Неверный логин или пароль';
+    try {
+      const data = await response.json();
+      detail = data.detail || detail;
+    } catch { /* ignore */ }
+    throw new Error(detail);
   }
 
   if (!response.ok) {
-    const errorText = await response.text();
-    throw new Error(errorText || `HTTP ${response.status}`);
+    let detail = `HTTP ${response.status}`;
+    try {
+      const data = await response.json();
+      detail = data.detail || detail;
+    } catch { /* ignore */ }
+    throw new Error(detail);
   }
 
   const contentType = response.headers.get('content-type') || '';
