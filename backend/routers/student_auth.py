@@ -12,7 +12,7 @@ router = APIRouter(prefix="/auth", tags=["Authentication"])
     response_model=TokenResponse,
     summary="Авторизация студента",
     responses={
-        401: {"description": "Неверный email или пароль"},
+        401: {"description": "Неверный логин или пароль"},
         422: {"description": "Ошибка валидации данных"},
         503: {"description": "Внешняя система недоступна"},
     }
@@ -22,14 +22,14 @@ async def student_login(data: StudentLoginRequest):
         async with httpx.AsyncClient() as client:
             response = await client.post(
                 EXTERNAL_AUTH_URL,
-                json={"email": data.email, "password": data.password},
+                json={"email": data.login, "password": data.password},
                 timeout=10.0
             )
     except httpx.RequestError:
         raise HTTPException(status_code=503, detail="Внешняя система недоступна")
 
     if response.status_code != 200:
-        raise HTTPException(status_code=401, detail="Неверный email или пароль")
+        raise HTTPException(status_code=401, detail="Неверный логин или пароль")
 
     external_data = ExternalStudentData(**response.json())
 

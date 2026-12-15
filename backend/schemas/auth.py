@@ -9,7 +9,7 @@ class TokenResponse(BaseModel):
     token_type: str = Field("bearer", description="Тип токена (всегда 'bearer')")
 
 class StudentLoginRequest(BaseModel):
-    email: str = Field(..., description="Email студента")
+    login: str = Field(..., description="Логин студента (email)")
     password: str = Field(..., description="Пароль студента")
 
 class ExternalStudentData(BaseModel):
