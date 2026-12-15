@@ -1,4 +1,7 @@
-export interface TokenResponse { access_token: string; token_type: string; }
+export interface TokenResponse {
+  access_token: string;
+  token_type: string;
+}
 
 export interface ExplanationDraft {
   explanatory_id: number;

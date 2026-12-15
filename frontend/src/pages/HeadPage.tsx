@@ -1,7 +1,7 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useState, useCallback } from 'react';
 import { AppLayout } from '../components/layout/AppLayout';
 import { fetchApi } from '../api/client';
-import { GroupedExplanations } from '../types/api';
+import type { GroupedExplanations } from '../types/api';
 import { ExplanationDetails } from '../components/explanations/ExplanationDetails';
 import styles from './HeadPage.module.css';
 
@@ -11,20 +11,23 @@ export function HeadPage() {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState('');
 
-  const load = async () => {
+  const load = useCallback(async () => {
     setLoading(true);
+    setError('');
     try {
       const data = await fetchApi<GroupedExplanations[]>('/admin/explanations');
       setGroups(data);
       if (data.length > 0 && !activeGroup) setActiveGroup(data[0].group_name);
-    } catch (e: any) {
-      setError(e.message);
+    } catch (e: unknown) {
+      setError(e instanceof Error ? e.message : 'Произошла ошибка');
     } finally {
       setLoading(false);
     }
-  };
+  }, [activeGroup]);
 
-  useEffect(() => { load(); }, []);
+  useEffect(() => {
+    void load();
+  }, [load]);
 
   const currentGroup = groups.find(g => g.group_name === activeGroup);
 

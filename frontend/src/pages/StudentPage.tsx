@@ -1,7 +1,7 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useState, useCallback } from 'react';
 import { AppLayout } from '../components/layout/AppLayout';
 import { fetchApi } from '../api/client';
-import { ExplanationDraft } from '../types/api';
+import type { ExplanationDraft } from '../types/api';
 import { ExplanationForm } from '../components/explanations/ExplanationForm';
 import styles from './StudentPage.module.css';
 
@@ -15,25 +15,28 @@ export function StudentPage() {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState('');
 
-  const load = async () => {
+  const load = useCallback(async () => {
     setLoading(true);
+    setError('');
     try {
       const data = await fetchApi<ExplanationDraft[]>('/student/explanations/my-drafts');
       const grouped = new Map<string, ExplanationDraft[]>();
       data.forEach(item => {
-        const key = item.absence_date.split('T')[0]; // группировка по дате
+        const key = item.absence_date.split('T')[0];
         if (!grouped.has(key)) grouped.set(key, []);
         grouped.get(key)!.push(item);
       });
       setDrafts(Array.from(grouped.entries()).map(([date, items]) => ({ date, items })));
-    } catch (e: any) {
-      setError(e.message);
+    } catch (e: unknown) {
+      setError(e instanceof Error ? e.message : 'Произошла ошибка');
     } finally {
       setLoading(false);
     }
-  };
+  }, []);
 
-  useEffect(() => { load(); }, []);
+  useEffect(() => {
+    void load();
+  }, [load]);
 
   return (
     <AppLayout>

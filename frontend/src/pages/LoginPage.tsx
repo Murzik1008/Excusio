@@ -1,11 +1,11 @@
-import { useState } from 'react';
+import { useState, type FormEvent } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { ToggleSwitch } from '../components/ui/ToggleSwitch';
 import { Input } from '../components/ui/Input';
 import { Button } from '../components/ui/Button';
 import { fetchApi } from '../api/client';
 import { useAuth } from '../auth/AuthContext';
-import { TokenResponse } from '../types/api';
+import type { TokenResponse } from '../types/api';
 import styles from './LoginPage.module.css';
 
 export function LoginPage() {
@@ -17,7 +17,7 @@ export function LoginPage() {
   const { login: authLogin } = useAuth();
   const navigate = useNavigate();
 
-  const handleSubmit = async (e: React.FormEvent) => {
+  const handleSubmit = async (e: FormEvent) => {
     e.preventDefault();
     setError('');
     setLoading(true);
@@ -27,13 +27,16 @@ export function LoginPage() {
         method: 'POST',
         body: JSON.stringify({ login, password }),
       });
-      // декодируем имя из токена
-      const payload = JSON.parse(atob(res.access_token.split('.')[1].replace(/-/g, '+').replace(/_/g, '/')));
+
+      const payload = JSON.parse(
+        atob(res.access_token.split('.')[1].replace(/-/g, '+').replace(/_/g, '/'))
+      );
       const name = payload.name || payload.sub || login;
       authLogin(res.access_token, role, name);
       navigate(role === 'student' ? '/student' : '/head');
-    } catch (err: any) {
-      setError(err.message || 'Ошибка входа');
+    } catch (err: unknown) {
+      const message = err instanceof Error ? err.message : 'Ошибка входа';
+      setError(message);
     } finally {
       setLoading(false);
     }
@@ -46,8 +49,21 @@ export function LoginPage() {
         <p className={styles.subtitle}>Система объяснительных</p>
         <ToggleSwitch value={role} onChange={setRole} />
         <form onSubmit={handleSubmit} className={styles.form}>
-          <Input label="Логин" id="login" value={login} onChange={e => setLogin(e.target.value)} required />
-          <Input label="Пароль" id="password" type="password" value={password} onChange={e => setPassword(e.target.value)} required />
+          <Input
+            label="Логин"
+            id="login"
+            value={login}
+            onChange={e => setLogin(e.target.value)}
+            required
+          />
+          <Input
+            label="Пароль"
+            id="password"
+            type="password"
+            value={password}
+            onChange={e => setPassword(e.target.value)}
+            required
+          />
           {error && <div className={styles.error}>{error}</div>}
           <Button type="submit" fullWidth disabled={loading}>
             {loading ? 'Вход...' : 'Войти'}

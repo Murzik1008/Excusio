@@ -7,7 +7,10 @@
 }
 .button:hover { opacity: 0.9; }
 .button:active { transform: scale(0.98); }
-.primary { background: var(--gradient-eva); color: var(--eva-gray-900); }
+.primary {
+  background: var(--eva-green-500);
+  color: var(--eva-gray-900);
+}
 .secondary { background: var(--eva-gray-400); color: var(--eva-white); }
 .danger { background: #e5484d; color: white; }
 .fullWidth { width: 100%; }

@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { Button } from '../ui/Button';
 import { fetchApi, downloadFile } from '../../api/client';
-import { ExplanationForAdmin } from '../../types/api';
+import type { ExplanationForAdmin } from '../../types/api';
 import { Download, Check, X } from 'lucide-react';
 import styles from './ExplanationDetails.module.css';
 
