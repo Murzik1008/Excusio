@@ -1,4 +1,5 @@
 from pydantic import BaseModel, Field
+from datetime import datetime
 
 class ExplanationForAdmin(BaseModel):
     explanatory_id: int
@@ -10,6 +11,7 @@ class ExplanationForAdmin(BaseModel):
     actions: str | None
     status: str
     file_path: str | None
+    date_write: datetime | None
 
 class GroupedExplanations(BaseModel):
     group_name: str

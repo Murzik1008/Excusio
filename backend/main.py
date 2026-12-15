@@ -12,11 +12,20 @@ from routers.submit_explanation import router as submit_router
 from routers.admin_explanations import router as admin_explanations_router
 from routers.download_file import router as download_file_router
 from routers.check_explanation import router as check_explanation_router
+from fastapi.middleware.cors import CORSMiddleware
 
 app = FastAPI(
     title="Excusio API",
     description="API для информационной системы управления объясниетельными",
     version="1.0.0"
+)
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["http://localhost:5173"],
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
 )
 
 def scheduled_sync_job():

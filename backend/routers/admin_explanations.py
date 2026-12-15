@@ -41,16 +41,17 @@ def get_explanations_for_admin(
         group_name = student_info["group"]
 
         item = ExplanationForAdmin(
-            explanatory_id=exp.id,
-            student_id=exp.id_student,
-            student_name=student_info["name"],
-            discipline_name=schedule_info["discipline_name"],
-            absence_date=schedule_info["date"],
-            cause=exp.cause,
-            actions=exp.actions,
-            status=exp.status.value,
-            file_path=exp.file_path
-        )
+    explanatory_id=exp.id,
+    student_id=exp.id_student,
+    student_name=student_info["name"],
+    discipline_name=schedule_info["discipline_name"],
+    absence_date=schedule_info["date"],
+    cause=exp.cause,
+    actions=exp.actions,
+    status=exp.status.value,
+    file_path=exp.file_path,
+    date_write=exp.date_write,  
+)
         grouped[group_name].append(item)
 
     result = [
