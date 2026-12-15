@@ -1,0 +1,13 @@
+.details { display: flex; flex-direction: column; gap: 0.5rem; margin-top: 0.8rem; padding-top: 0.8rem; border-top: 1px solid var(--eva-gray-400); }
+.row { font-size: 0.95rem; color: var(--eva-gray-900); }
+.fileBtn {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: var(--eva-gray-700);
+  font-size: 0.9rem;
+  text-decoration: underline;
+}
+.checkboxRow { display: flex; align-items: center; gap: 0.5rem; font-size: 0.95rem; }
+.actionsRow { display: flex; gap: 0.8rem; margin-top: 0.4rem; }
+.actionsRow button { display: flex; align-items: center; gap: 0.4rem; }

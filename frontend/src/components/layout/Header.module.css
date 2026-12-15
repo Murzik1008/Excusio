@@ -1,0 +1,51 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.8rem 2rem;
+  background: var(--eva-gray-900);
+  color: var(--eva-white);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+.logo {
+  font-size: 1.4rem;
+  font-weight: 700;
+  background: var(--gradient-eva);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.userMenu { position: relative; }
+.userButton {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: var(--eva-white);
+  font-size: 0.95rem;
+  padding: 0.4rem 0.8rem;
+  border-radius: 8px;
+  transition: background 0.2s;
+}
+.userButton:hover { background: var(--eva-gray-700); }
+.dropdown {
+  position: absolute;
+  right: 0;
+  top: 110%;
+  background: var(--eva-white);
+  color: var(--eva-gray-900);
+  border-radius: 8px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+  min-width: 160px;
+  overflow: hidden;
+  z-index: 100;
+}
+.logoutBtn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  width: 100%;
+  padding: 0.7rem 1rem;
+  color: var(--eva-gray-900);
+  font-size: 0.95rem;
+  transition: background 0.2s;
+}
+.logoutBtn:hover { background: var(--eva-gray-100); }
