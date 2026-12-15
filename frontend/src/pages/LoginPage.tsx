@@ -10,7 +10,7 @@ import styles from './LoginPage.module.css';
 
 export function LoginPage() {
   const [role, setRole] = useState<'student' | 'head'>('student');
-  const [identifier, setIdentifier] = useState('');
+  const [login, setLogin] = useState('');
   const [password, setPassword] = useState('');
   const [error, setError] = useState('');
   const [loading, setLoading] = useState(false);
@@ -26,19 +26,16 @@ export function LoginPage() {
 
     try {
       const endpoint = role === 'student' ? '/auth/login_student' : '/auth/login_head';
-      const payload = role === 'student'
-        ? { email: identifier, password }
-        : { login: identifier, password };
 
       const res = await fetchApi<TokenResponse>(endpoint, {
         method: 'POST',
-        body: JSON.stringify(payload),
+        body: JSON.stringify({ login, password }),
       });
 
       const jwtPayload = JSON.parse(
         atob(res.access_token.split('.')[1].replace(/-/g, '+').replace(/_/g, '/'))
       );
-      const name = jwtPayload.name || jwtPayload.sub || identifier;
+      const name = jwtPayload.name || jwtPayload.sub || login;
       authLogin(res.access_token, role, name);
       navigate(role === 'student' ? '/student' : '/head');
     } catch (err: unknown) {
@@ -58,10 +55,10 @@ export function LoginPage() {
         <form onSubmit={handleSubmit} className={styles.form} noValidate>
           <Input
             label="Логин"
-            id="identifier"
+            id="login"
             type="text"
-            value={identifier}
-            onChange={e => setIdentifier(e.target.value)}
+            value={login}
+            onChange={e => setLogin(e.target.value)}
             required
           />
           <Input
