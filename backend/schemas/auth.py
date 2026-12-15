@@ -9,11 +9,10 @@ class TokenResponse(BaseModel):
     token_type: str = Field("bearer", description="Тип токена (всегда 'bearer')")
 
 class StudentLoginRequest(BaseModel):
-    login: str = Field(..., description="Логин студента")
+    email: str = Field(..., description="Email студента")
     password: str = Field(..., description="Пароль студента")
 
 class ExternalStudentData(BaseModel):
-    student_id: int = Field(..., description="ID студента")
-    last_name: str = Field(..., description="Фамилия")
-    first_name: str = Field(..., description="Имя")
-    middle_name: str = Field(..., description="Отчество")
+    id: int = Field(..., description="ID студента во внешней системе")
+    fullName: str = Field(..., description="ФИО студента")
+    livesInDormitory: bool = Field(..., description="Живёт ли в общежитии")
