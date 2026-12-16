@@ -21,6 +21,16 @@ export function LoginPage() {
     e.preventDefault();
     e.stopPropagation();
 
+    // Проверка по конкретным полям
+    if (!login.trim()) {
+      setError('Введите логин');
+      return;
+    }
+    if (!password.trim()) {
+      setError('Введите пароль');
+      return;
+    }
+
     setError('');
     setLoading(true);
 
