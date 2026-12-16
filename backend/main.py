@@ -13,6 +13,7 @@ from routers.admin_explanations import router as admin_explanations_router
 from routers.download_file import router as download_file_router
 from routers.check_explanation import router as check_explanation_router
 from fastapi.middleware.cors import CORSMiddleware
+from routers.ai import router as ai_router
 
 app = FastAPI(
     title="Excusio API",
@@ -58,3 +59,4 @@ app.include_router(submit_router)
 app.include_router(admin_explanations_router)
 app.include_router(download_file_router)
 app.include_router(check_explanation_router)
+app.include_router(ai_router)
