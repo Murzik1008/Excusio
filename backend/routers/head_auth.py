@@ -23,6 +23,9 @@ def login(data: LoginRequest, db: Session = Depends(get_db)):
             detail="Неверный логин или пароль"
         )
     
-    access_token = create_access_token(data={"sub": head.login})
+    access_token = create_access_token(data={
+    "sub": head.login,
+    "name": head.name,
+})
     
     return {"access_token": access_token, "token_type": "bearer"}
