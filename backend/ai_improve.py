@@ -18,7 +18,7 @@ def _get_client() -> GigaChat:
 
 def _chat_json(client: GigaChat, prompt: str) -> dict:
     chat = Chat(
-        model="GigaChat",
+        model="GigaChat-2-Pro",
         messages=[Messages(role=MessagesRole.USER, content=prompt)],
         response_format={
             "type": "json_schema",
