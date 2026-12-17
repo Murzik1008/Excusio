@@ -6,24 +6,29 @@ import { Download, Check, X } from 'lucide-react';
 import styles from './ExplanationDetails.module.css';
 
 interface Props {
-  explanation: ExplanationForAdmin;
+  explanations: ExplanationForAdmin[];
+  groupName: string;
   onChecked: () => void;
 }
 
-export function ExplanationDetails({ explanation, onChecked }: Props) {
-  const [isRespect, setIsRespect] = useState(explanation.status === 'ACCEPTED');
+export function ExplanationDetails({ explanations, groupName, onChecked }: Props) {
+  const [isRespect, setIsRespect] = useState(false);
   const [loading, setLoading] = useState(false);
 
-  const check = async (accept: boolean) => {
+  const first = explanations[0];
+
+  const checkGroup = async (accept: boolean) => {
     setLoading(true);
     try {
-      await fetchApi(`/admin/explanations/${explanation.explanatory_id}/check`, {
-        method: 'PATCH',
-        body: JSON.stringify({ is_respect: accept ? isRespect : false }),
-      });
+      for (const exp of explanations) {
+        await fetchApi(`/admin/explanations/${exp.explanatory_id}/check`, {
+          method: 'PATCH',
+          body: JSON.stringify({ is_respect: accept ? isRespect : false }),
+        });
+      }
       onChecked();
-    } catch (e: any) {
-      alert(e.message);
+    } catch (e: unknown) {
+      alert(e instanceof Error ? e.message : 'Ошибка проверки');
     } finally {
       setLoading(false);
     }
@@ -31,30 +36,53 @@ export function ExplanationDetails({ explanation, onChecked }: Props) {
 
   return (
     <div className={styles.details}>
-      <div className={styles.row}><b>Группа:</b> (определяется на бэкенде)</div>
-      <div className={styles.row}><b>Дата пропуска:</b> {new Date(explanation.absence_date).toLocaleDateString('ru-RU')}</div>
-      <div className={styles.row}><b>Причина:</b> {explanation.cause}</div>
-      <div className={styles.row}><b>Действия:</b> {explanation.actions}</div>
-      {explanation.date_write && (
-        <div className={styles.row}><b>Дата написания:</b> {new Date(explanation.date_write).toLocaleString('ru-RU')}</div>
+      <div className={styles.row}><b>Группа:</b> {groupName}</div>
+      <div className={styles.row}>
+        <b>Дата пропуска:</b> {new Date(first.absence_date).toLocaleDateString('ru-RU')}
+      </div>
+
+      <div className={styles.row}>
+        <b>Дисциплины:</b>
+        <ul>
+          {explanations.map((exp) => (
+            <li key={exp.explanatory_id}>
+              {exp.discipline_name}
+              {exp.file_path && (
+                <button
+                  className={styles.fileBtn}
+                  onClick={() =>
+                    downloadFile(
+                      `/admin/explanations/${exp.explanatory_id}/file`,
+                      `file_${exp.explanatory_id}`
+                    )
+                  }
+                >
+                  <Download size={14} /> Скачать
+                </button>
+              )}
+            </li>
+          ))}
+        </ul>
+      </div>
+
+      <div className={styles.row}><b>Причина:</b> {first.cause}</div>
+      <div className={styles.row}><b>Действия:</b> {first.actions}</div>
+      {first.date_write && (
+        <div className={styles.row}>
+          <b>Дата написания:</b> {new Date(first.date_write).toLocaleString('ru-RU')}
+        </div>
       )}
-      {explanation.file_path && (
-        <button
-          className={styles.fileBtn}
-          onClick={() => downloadFile(`/admin/explanations/${explanation.explanatory_id}/file`, `file_${explanation.explanatory_id}`)}
-        >
-          <Download size={16} /> Скачать файл
-        </button>
-      )}
+
       <label className={styles.checkboxRow}>
         <input type="checkbox" checked={isRespect} onChange={e => setIsRespect(e.target.checked)} />
         Уважительная причина
       </label>
+
       <div className={styles.actionsRow}>
-        <Button onClick={() => check(true)} disabled={loading}>
+        <Button onClick={() => checkGroup(true)} disabled={loading}>
           <Check size={16} /> Принять
         </Button>
-        <Button variant="danger" onClick={() => check(false)} disabled={loading}>
+        <Button variant="danger" onClick={() => checkGroup(false)} disabled={loading}>
           <X size={16} /> Отправить на переписывание
         </Button>
       </div>

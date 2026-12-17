@@ -1,9 +1,24 @@
 import { useEffect, useState, useCallback } from 'react';
 import { AppLayout } from '../components/layout/AppLayout';
 import { fetchApi } from '../api/client';
-import type { GroupedExplanations } from '../types/api';
+import type { GroupedExplanations, ExplanationForAdmin } from '../types/api';
 import { ExplanationDetails } from '../components/explanations/ExplanationDetails';
 import styles from './HeadPage.module.css';
+
+interface GroupedByDate {
+  date: string;
+  items: ExplanationForAdmin[];
+}
+
+function groupByDate(explanations: ExplanationForAdmin[]): GroupedByDate[] {
+  const map = new Map<string, ExplanationForAdmin[]>();
+  explanations.forEach(exp => {
+    const key = exp.absence_date.split('T')[0];
+    if (!map.has(key)) map.set(key, []);
+    map.get(key)!.push(exp);
+  });
+  return Array.from(map.entries()).map(([date, items]) => ({ date, items }));
+}
 
 export function HeadPage() {
   const [groups, setGroups] = useState<GroupedExplanations[]>([]);
@@ -26,10 +41,12 @@ export function HeadPage() {
   }, [activeGroup]);
 
   useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     void load();
   }, [load]);
 
   const currentGroup = groups.find(g => g.group_name === activeGroup);
+  const groupedByDate = currentGroup ? groupByDate(currentGroup.explanations) : [];
 
   return (
     <AppLayout>
@@ -51,13 +68,19 @@ export function HeadPage() {
             ))}
           </aside>
           <div className={styles.content}>
-            {currentGroup && currentGroup.explanations.map(exp => (
-              <div key={exp.explanatory_id} className={styles.card}>
+            {groupedByDate.map(group => (
+              <div key={group.date} className={styles.card}>
                 <div className={styles.cardHeader}>
-                  <span className={styles.name}>{exp.student_name}</span>
-                  <span className={styles.date}>{new Date(exp.absence_date).toLocaleDateString('ru-RU')}</span>
+                  <span className={styles.name}>{group.items[0].student_name}</span>
+                  <span className={styles.date}>
+                    {new Date(group.date).toLocaleDateString('ru-RU')}
+                  </span>
                 </div>
-                <ExplanationDetails explanation={exp} onChecked={load} />
+                <ExplanationDetails
+                  explanations={group.items}
+                  groupName={activeGroup || ''}
+                  onChecked={load}
+                />
               </div>
             ))}
           </div>
