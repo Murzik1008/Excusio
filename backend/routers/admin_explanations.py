@@ -1,6 +1,7 @@
+import os
+from collections import defaultdict
 from fastapi import APIRouter, Depends
 from sqlalchemy.orm import Session
-from collections import defaultdict
 import httpx
 
 from database import get_db
@@ -12,12 +13,32 @@ from schemas.AdminExplanationResponse import ExplanationForAdmin, GroupedExplana
 router = APIRouter(prefix="/admin/explanations", tags=["Admin Explanations"])
 
 EXTERNAL_SCHEDULE_URL = "https://15f4lggn-7079.eun1.devtunnels.ms/api/Schedule/{id}/info"
+EXTERNAL_STUDENT_GROUP_URL = "https://lx7dfnh2-5080.euw.devtunnels.ms/api/Students/{id}/group"
+
+
+def _get_student_group(student_id: int) -> str:
+    """Возвращает название группы студента или 'Без группы' при ошибке."""
+    api_key = os.getenv("EXTERNAL_API_KEY")
+    if not api_key:
+        return "Без группы"
+    try:
+        resp = httpx.get(
+            EXTERNAL_STUDENT_GROUP_URL.format(id=student_id),
+            headers={"X-Api-Key": api_key, "Accept": "application/json"},
+            timeout=10.0,
+        )
+        if resp.status_code == 200:
+            data = resp.json()
+            return data.get("groupName", "Без группы")
+    except httpx.RequestError:
+        pass
+    return "Без группы"
 
 
 @router.get("", response_model=list[GroupedExplanations])
 def get_explanations_for_admin(
     db: Session = Depends(get_db),
-    current_head: Head_of_department = Depends(get_current_head)
+    current_head: Head_of_department = Depends(get_current_head),
 ):
     explanations = db.query(Explanatory).filter(
         Explanatory.status == ExplanationStatus.SUBMITTED
@@ -26,26 +47,18 @@ def get_explanations_for_admin(
     if not explanations:
         return []
 
-    mock_students = {
-        12345: {"name": "Иванов Иван Иванович", "group": "ИВТ-21"},
-        67890: {"name": "Петрова Анна Сергеевна", "group": "ПИ-22"},
-    }
-
     grouped = defaultdict(list)
 
     for exp in explanations:
-        student_info = mock_students.get(
-            exp.id_student,
-            {"name": "Неизвестно", "group": "Без группы"}
-        )
+        group_name = _get_student_group(exp.id_student)
 
+        # расписание пары
         discipline_name = "Неизвестно"
         absence_date = "Неизвестно"
-
         try:
             resp = httpx.get(
                 EXTERNAL_SCHEDULE_URL.format(id=exp.id_pari),
-                timeout=10.0
+                timeout=10.0,
             )
             if resp.status_code == 200:
                 data = resp.json()
@@ -54,12 +67,10 @@ def get_explanations_for_admin(
         except httpx.RequestError:
             pass
 
-        group_name = student_info["group"]
-
         item = ExplanationForAdmin(
             explanatory_id=exp.id,
             student_id=exp.id_student,
-            student_name=student_info["name"],
+            student_name="Неизвестно",  # ФИО пока нет в этом эндпоинте
             discipline_name=discipline_name,
             absence_date=absence_date,
             cause=exp.cause,
@@ -70,9 +81,7 @@ def get_explanations_for_admin(
         )
         grouped[group_name].append(item)
 
-    result = [
+    return [
         GroupedExplanations(group_name=group, explanations=items)
         for group, items in grouped.items()
     ]
-
-    return result
