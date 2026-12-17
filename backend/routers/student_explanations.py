@@ -34,12 +34,14 @@ def get_my_drafts(
                 EXTERNAL_SCHEDULE_URL.format(id=draft.id_pari),
                 timeout=10.0
             )
+            print(f"[schedule] id={draft.id_pari} status={resp.status_code}")
             if resp.status_code == 200:
                 data = resp.json()
+                print(f"[schedule] data={data}")
                 discipline_name = data.get("disciplineName", "Неизвестно")
                 absence_date = data.get("date", "Неизвестно")
-        except httpx.RequestError:
-            pass
+        except httpx.RequestError as e:
+            print(f"[schedule] id={draft.id_pari} ERROR: {e}")
 
         result.append({
             "explanatory_id": draft.id,
