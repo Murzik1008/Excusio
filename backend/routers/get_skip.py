@@ -1,11 +1,14 @@
+import httpx
+from datetime import date
 from sqlalchemy.orm import Session
+from fastapi import APIRouter, Depends
+from database import get_db
 from models.Explanatory import Explanatory, ExplanationStatus
 from schemas.ExternalAbsenceItem import ExternalAbsenceItem
-from fastapi import APIRouter, Depends
-from sqlalchemy.orm import Session
-from database import get_db
 
 router = APIRouter(prefix="/sync", tags=["Sync"])
+
+EXTERNAL_ABSENCE_URL = "https://9qgkrmv3-7230.euw.devtunnels.ms/api/Attendance/absences"
 
 @router.post("/manual")
 def manual_sync(db: Session = Depends(get_db)):
@@ -19,7 +22,6 @@ def process_absences(db: Session, absences: list[ExternalAbsenceItem]):
             Explanatory.id_student == item.student_id,
             Explanatory.id_pari == item.pari_id
         ).first()
-        
         if not existing:
             db.add(Explanatory(
                 id_student=item.student_id,
@@ -27,19 +29,17 @@ def process_absences(db: Session, absences: list[ExternalAbsenceItem]):
                 status=ExplanationStatus.DRAFT
             ))
             added_count += 1
-            
     db.commit()
     return {"added": added_count}
 
 def fetch_and_sync_absences(db: Session):
-    
-    mock_response_data = [
-        {"student_id": 12345, "pari_id": 101},
-        {"student_id": 12345, "pari_id": 102},
-        {"student_id": 67890, "pari_id": 103},
-    ]
-
-    absences = [ExternalAbsenceItem(**item) for item in mock_response_data]
-    
-    result = process_absences(db, absences)
-    return result
+    today = date.today().isoformat()  
+    response = httpx.get(
+        EXTERNAL_ABSENCE_URL,
+        params={"date": today},
+        timeout=10.0
+    )
+    response.raise_for_status()
+    data = response.json()
+    absences = [ExternalAbsenceItem.model_validate(item) for item in data]
+    return process_absences(db, absences)
