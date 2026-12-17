@@ -8,6 +8,29 @@
   resize: vertical;
   min-height: 70px;
   background: var(--eva-white);
+  width: 100%;
 }
 .textarea:focus { outline: none; border-color: var(--eva-green-500); }
 .error { color: #e5484d; font-size: 0.85rem; }
+
+.fieldWithButton {
+  position: relative;
+}
+
+.aiButton {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background: var(--eva-green-300);
+  color: var(--eva-gray-900);
+  border-radius: 6px;
+  padding: 4px 6px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.75rem;
+  transition: background 0.2s;
+  opacity: 0.8;
+}
+.aiButton:hover:not(:disabled) { background: var(--eva-green-500); opacity: 1; }
+.aiButton:disabled { opacity: 0.4; cursor: not-allowed; }
