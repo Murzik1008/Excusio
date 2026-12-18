@@ -9,7 +9,7 @@ from schemas.ExplanationDraftResponse import ExplanationDraftResponse
 
 router = APIRouter(prefix="/student/explanations", tags=["Student Explanations"])
 
-EXTERNAL_SCHEDULE_URL = "https://15f4lggn-7079.eun1.devtunnels.ms/api/Schedule/{id}/info"
+EXTERNAL_SCHEDULE_URL = "https://wlwm1j9s-7079.euw.devtunnels.ms/api/Schedule/{id}/info"
 
 
 @router.get("/my-drafts", response_model=list[ExplanationDraftResponse])
