@@ -13,7 +13,7 @@ from schemas.AdminExplanationResponse import ExplanationForAdmin, GroupedExplana
 router = APIRouter(prefix="/admin/explanations", tags=["Admin Explanations"])
 
 EXTERNAL_SCHEDULE_URL = "https://15f4lggn-7079.eun1.devtunnels.ms/api/Schedule/{id}/info"
-EXTERNAL_STUDENT_GROUP_URL = "https://lx7dfnh2-5080.euw.devtunnels.ms/api/Students/{id}/group"
+EXTERNAL_STUDENT_GROUP_URL = "https://fv4pvk8g-5080.euw.devtunnels.ms/api/Students/{id}/group"
 
 
 def _get_student_group(student_id: int) -> str:
