@@ -3,7 +3,7 @@ from schemas.auth import StudentLoginRequest, ExternalStudentData, TokenResponse
 from auth.core import create_access_token
 import httpx
 
-EXTERNAL_AUTH_URL = "https://fv4pvk8g-5058.euw.devtunnels.ms/api/Students/verify-dormitory"
+EXTERNAL_AUTH_URL = "https://fv4pvk8g-5080.euw.devtunnels.ms/api/Students/verify-dormitory"
 
 router = APIRouter(prefix="/auth", tags=["Authentication"])
 
