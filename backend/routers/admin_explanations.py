@@ -17,7 +17,6 @@ EXTERNAL_STUDENT_GROUP_URL = "https://fv4pvk8g-5080.euw.devtunnels.ms/api/Studen
 
 
 def _get_student_group(student_id: int) -> str:
-    """Возвращает название группы студента или 'Без группы' при ошибке."""
     api_key = os.getenv("EXTERNAL_API_KEY")
     if not api_key:
         return "Без группы"
@@ -35,7 +34,8 @@ def _get_student_group(student_id: int) -> str:
     return "Без группы"
 
 
-@router.get("", response_model=list[GroupedExplanations])
+@router.get("", response_model=list[GroupedExplanations],
+            summary="Получения объяснительных заведущим отделением")
 def get_explanations_for_admin(
     db: Session = Depends(get_db),
     current_head: Head_of_department = Depends(get_current_head),

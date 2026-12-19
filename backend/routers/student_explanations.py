@@ -12,7 +12,9 @@ router = APIRouter(prefix="/student/explanations", tags=["Student Explanations"]
 EXTERNAL_SCHEDULE_URL = "https://wlwm1j9s-7079.euw.devtunnels.ms/api/Schedule/{id}/info"
 
 
-@router.get("/my-drafts", response_model=list[ExplanationDraftResponse])
+@router.get("/my-drafts",
+            response_model=list[ExplanationDraftResponse],
+            summary="Получение своих объяснительных(для студента)")
 def get_my_drafts(
     db: Session = Depends(get_db),
     current_student: dict = Depends(get_current_student)

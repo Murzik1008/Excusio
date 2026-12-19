@@ -10,7 +10,7 @@ router = APIRouter(prefix="/sync", tags=["Sync"])
 
 EXTERNAL_ABSENCE_URL = "https://9qgkrmv3-7230.euw.devtunnels.ms/api/Attendance/absences"
 
-@router.post("/manual")
+@router.post("/manual", summary="Синхронизация пропусков")
 def manual_sync(db: Session = Depends(get_db)):
     result = fetch_and_sync_absences(db)
     return {"message": "Синхронизация завершена", "details": result}
