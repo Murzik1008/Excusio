@@ -17,10 +17,11 @@ MOCK_SCHEDULE: Dict[int, dict] = {
 
 # Заглушки пропусков: разные студенты, разные пары, в т.ч. несколько пар в один день
 MOCK_ABSENCES: List[dict] = [
-    {"student_id": 5, "pari_id": 4},
-    {"student_id": 5, "pari_id": 14},
-    {"student_id": 6, "pari_id": 3},
-    {"student_id": 7, "pari_id": 15},
+    {"student_id": 5, "pari_id": 3},   # 16.12.2026 — Системное программирование
+    {"student_id": 5, "pari_id": 4},   # 16.12.2026 — Базы данных
+    {"student_id": 5, "pari_id": 14},  # 18.12.2026 — Веб-программирование
+    {"student_id": 6, "pari_id": 3},   # 16.12.2026 — Системное программирование
+    {"student_id": 7, "pari_id": 15},  # 19.12.2026 — Физика
 ]
 
 MOCK_LOGINS: Dict[str, int] = {
