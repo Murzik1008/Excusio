@@ -2,8 +2,6 @@ import os
 import json
 from gigachat import GigaChat
 from gigachat.models import Chat, Messages, MessagesRole
-from config import use_mocks
-from mocks import MOCK_AI_CAUSE, MOCK_AI_ACTIONS
 
 
 def _get_client() -> GigaChat:
@@ -20,7 +18,7 @@ def _get_client() -> GigaChat:
 
 def _chat_json(client: GigaChat, prompt: str) -> dict:
     chat = Chat(
-        model="GigaChat-2-Pro",  # или "GigaChat-2"
+        model="GigaChat-2-Pro",
         messages=[Messages(role=MessagesRole.USER, content=prompt)],
         response_format={
             "type": "json_schema",
@@ -38,9 +36,6 @@ def _chat_json(client: GigaChat, prompt: str) -> dict:
 
 
 def improve_cause(cause: str) -> str:
-    if use_mocks():
-        return MOCK_AI_CAUSE
-
     client = _get_client()
     prompt = f"""Ты — студент, который пишет объяснительную записку в деканат.
 Перепиши причину пропуска занятия в официально-деловом стиле, сохранив смысл и факты.
@@ -55,9 +50,6 @@ def improve_cause(cause: str) -> str:
 
 
 def improve_actions(actions: str) -> str:
-    if use_mocks():
-        return MOCK_AI_ACTIONS
-
     client = _get_client()
     prompt = f"""Ты — студент, который пишет объяснительную записку в деканат.
 Перепиши описание того, что ты предпримешь для восстановления пропущенного материала, в официально-деловом стиле, сохранив смысл.
