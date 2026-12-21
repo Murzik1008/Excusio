@@ -5,6 +5,8 @@ from fastapi import APIRouter, Depends
 from database import get_db
 from models.Explanatory import Explanatory, ExplanationStatus
 from schemas.ExternalAbsenceItem import ExternalAbsenceItem
+from config import use_mocks
+from mocks import MOCK_ABSENCES
 
 router = APIRouter(prefix="/sync", tags=["Sync"])
 
@@ -33,13 +35,15 @@ def process_absences(db: Session, absences: list[ExternalAbsenceItem]):
     return {"added": added_count}
 
 def fetch_and_sync_absences(db: Session):
-    today = date.today().isoformat()  
-    response = httpx.get(
-        EXTERNAL_ABSENCE_URL,
-        params={"date": today},
-        timeout=10.0
-    )
-    response.raise_for_status()
-    data = response.json()
-    absences = [ExternalAbsenceItem.model_validate(item) for item in data]
+    if use_mocks():
+        absences = [ExternalAbsenceItem(**item) for item in MOCK_ABSENCES]
+    else:
+        today = date.today().isoformat()
+        response = httpx.get(
+            EXTERNAL_ABSENCE_URL,
+            params={"date": today},
+            timeout=10.0,
+        )
+        response.raise_for_status()
+        absences = [ExternalAbsenceItem.model_validate(item) for item in response.json()]
     return process_absences(db, absences)

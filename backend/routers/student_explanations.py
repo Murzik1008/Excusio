@@ -2,6 +2,8 @@ from fastapi import APIRouter, Depends
 from sqlalchemy.orm import Session
 import httpx
 
+from config import use_mocks
+from mocks import MOCK_SCHEDULE
 from database import get_db
 from auth.deps import get_current_student
 from models.Explanatory import Explanatory, ExplanationStatus
@@ -12,9 +14,11 @@ router = APIRouter(prefix="/student/explanations", tags=["Student Explanations"]
 EXTERNAL_SCHEDULE_URL = "https://wlwm1j9s-7079.euw.devtunnels.ms/api/Schedule/{id}/info"
 
 
-@router.get("/my-drafts",
-            response_model=list[ExplanationDraftResponse],
-            summary="Получение своих объяснительных(для студента)")
+@router.get(
+    "/my-drafts",
+    response_model=list[ExplanationDraftResponse],
+    summary="Получение своих объяснительных (для студента)",
+)
 def get_my_drafts(
     db: Session = Depends(get_db),
     current_student: dict = Depends(get_current_student)
@@ -31,19 +35,24 @@ def get_my_drafts(
         discipline_name = "Неизвестно"
         absence_date = "Неизвестно"
 
-        try:
-            resp = httpx.get(
-                EXTERNAL_SCHEDULE_URL.format(id=draft.id_pari),
-                timeout=10.0
-            )
-            print(f"[schedule] id={draft.id_pari} status={resp.status_code}")
-            if resp.status_code == 200:
-                data = resp.json()
-                print(f"[schedule] data={data}")
-                discipline_name = data.get("disciplineName", "Неизвестно")
-                absence_date = data.get("date", "Неизвестно")
-        except httpx.RequestError as e:
-            print(f"[schedule] id={draft.id_pari} ERROR: {e}")
+        if use_mocks():
+            mock = MOCK_SCHEDULE.get(draft.id_pari, {})
+            discipline_name = mock.get("disciplineName", "Неизвестно")
+            absence_date = mock.get("date", "Неизвестно")
+        else:
+            try:
+                resp = httpx.get(
+                    EXTERNAL_SCHEDULE_URL.format(id=draft.id_pari),
+                    timeout=10.0
+                )
+                print(f"[schedule] id={draft.id_pari} status={resp.status_code}")
+                if resp.status_code == 200:
+                    data = resp.json()
+                    print(f"[schedule] data={data}")
+                    discipline_name = data.get("disciplineName", "Неизвестно")
+                    absence_date = data.get("date", "Неизвестно")
+            except httpx.RequestError as e:
+                print(f"[schedule] id={draft.id_pari} ERROR: {e}")
 
         result.append({
             "explanatory_id": draft.id,

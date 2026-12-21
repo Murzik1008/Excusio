@@ -1,5 +1,7 @@
+import os
 from fastapi import APIRouter, Depends, HTTPException, Path
 from sqlalchemy.orm import Session
+import httpx
 
 from database import get_db
 from auth.deps import get_current_head
@@ -8,6 +10,29 @@ from models.Head_of_department import Head_of_department
 from schemas.AdminExplanationResponse import ExplanationCheckRequest
 
 router = APIRouter(prefix="/admin/explanations", tags=["Admin Explanations"])
+
+EXTERNAL_EXCUSE_URL = "https://9qgkrmv3-7230.euw.devtunnels.ms/api/Attendance/excuse-status"
+
+def _send_excuse_status(pari_id: int, student_id: int, status_value: int | None) -> None:
+    api_key = os.getenv("EXTERNAL_API_KEY")
+    headers = {"Content-Type": "application/json"}
+    if api_key:
+        headers["X-Api-Key"] = api_key
+
+    try:
+        resp = httpx.patch(
+            EXTERNAL_EXCUSE_URL,
+            json={
+                "idLesson": pari_id,
+                "idStudent": student_id,
+                "excuseStatus": status_value,
+            },
+            headers=headers,
+            timeout=10.0,
+        )
+        print(f"[excuse-status] pari={pari_id} student={student_id} status={status_value} -> {resp.status_code}")
+    except httpx.RequestError as e:
+        print(f"[excuse-status] ERROR: {e}")
 
 @router.patch(
     "/{explanatory_id}/check",
@@ -33,11 +58,15 @@ def check_explanation(
     if data.is_respect:
         exp.status = ExplanationStatus.ACCEPTED
         exp.is_respect = True
+        external_status = 1
     else:
         exp.status = ExplanationStatus.REJECTED
         exp.is_respect = False
+        external_status = None  
 
     db.commit()
+
+    _send_excuse_status(exp.id_pari, exp.id_student, external_status)
 
     return {
         "message": "Решение принято",

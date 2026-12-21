@@ -4,6 +4,8 @@ from fastapi import APIRouter, Depends
 from sqlalchemy.orm import Session
 import httpx
 
+from config import use_mocks
+from mocks import MOCK_STUDENTS, MOCK_SCHEDULE
 from database import get_db
 from auth.deps import get_current_head
 from models.Explanatory import Explanatory, ExplanationStatus
@@ -34,8 +36,11 @@ def _get_student_group(student_id: int) -> str:
     return "Без группы"
 
 
-@router.get("", response_model=list[GroupedExplanations],
-            summary="Получения объяснительных заведущим отделением")
+@router.get(
+    "",
+    response_model=list[GroupedExplanations],
+    summary="Получение объяснительных заведующим отделением",
+)
 def get_explanations_for_admin(
     db: Session = Depends(get_db),
     current_head: Head_of_department = Depends(get_current_head),
@@ -50,27 +55,36 @@ def get_explanations_for_admin(
     grouped = defaultdict(list)
 
     for exp in explanations:
-        group_name = _get_student_group(exp.id_student)
-
-        # расписание пары
         discipline_name = "Неизвестно"
         absence_date = "Неизвестно"
-        try:
-            resp = httpx.get(
-                EXTERNAL_SCHEDULE_URL.format(id=exp.id_pari),
-                timeout=10.0,
-            )
-            if resp.status_code == 200:
-                data = resp.json()
-                discipline_name = data.get("disciplineName", "Неизвестно")
-                absence_date = data.get("date", "Неизвестно")
-        except httpx.RequestError:
-            pass
+
+        if use_mocks():
+            student_mock = MOCK_STUDENTS.get(exp.id_student, {})
+            group_name = student_mock.get("groupName", "Без группы")
+            student_name = student_mock.get("fullName", "Неизвестно")
+            sched_mock = MOCK_SCHEDULE.get(exp.id_pari, {})
+            discipline_name = sched_mock.get("disciplineName", "Неизвестно")
+            absence_date = sched_mock.get("date", "Неизвестно")
+        else:
+            group_name = _get_student_group(exp.id_student)
+            student_name = "Неизвестно"  # ФИО пока нет в этом эндпоинте
+
+            try:
+                resp = httpx.get(
+                    EXTERNAL_SCHEDULE_URL.format(id=exp.id_pari),
+                    timeout=10.0,
+                )
+                if resp.status_code == 200:
+                    data = resp.json()
+                    discipline_name = data.get("disciplineName", "Неизвестно")
+                    absence_date = data.get("date", "Неизвестно")
+            except httpx.RequestError:
+                pass
 
         item = ExplanationForAdmin(
             explanatory_id=exp.id,
             student_id=exp.id_student,
-            student_name="Неизвестно",  # ФИО пока нет в этом эндпоинте
+            student_name=student_name,
             discipline_name=discipline_name,
             absence_date=absence_date,
             cause=exp.cause,
