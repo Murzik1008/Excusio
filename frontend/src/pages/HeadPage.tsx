@@ -25,6 +25,7 @@ export function HeadPage() {
   const [activeGroup, setActiveGroup] = useState<string | null>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState('');
+  const [hiddenIds, setHiddenIds] = useState<Set<number>>(new Set());
 
   const load = useCallback(async () => {
     setLoading(true);
@@ -32,21 +33,36 @@ export function HeadPage() {
     try {
       const data = await fetchApi<GroupedExplanations[]>('/admin/explanations');
       setGroups(data);
-      if (data.length > 0 && !activeGroup) setActiveGroup(data[0].group_name);
+      setActiveGroup(prev => {
+        if (prev && data.some(g => g.group_name === prev)) return prev;
+        return data.length > 0 ? data[0].group_name : null;
+      });
     } catch (e: unknown) {
       setError(e instanceof Error ? e.message : 'Произошла ошибка');
     } finally {
       setLoading(false);
     }
-  }, [activeGroup]);
+  }, []);
 
   useEffect(() => {
     // eslint-disable-next-line react-hooks/set-state-in-effect
     void load();
   }, [load]);
 
+  const hideGroup = (ids: number[]) => {
+    setHiddenIds(prev => {
+      const next = new Set(prev);
+      ids.forEach(id => next.add(id));
+      return next;
+    });
+  };
+
   const currentGroup = groups.find(g => g.group_name === activeGroup);
-  const groupedByDate = currentGroup ? groupByDate(currentGroup.explanations) : [];
+  const groupedByDate = currentGroup
+    ? groupByDate(currentGroup.explanations).filter(group =>
+        group.items.some(exp => !hiddenIds.has(exp.explanatory_id))
+      )
+    : [];
 
   return (
     <AppLayout>
@@ -68,21 +84,27 @@ export function HeadPage() {
             ))}
           </aside>
           <div className={styles.content}>
-            {groupedByDate.map(group => (
-              <div key={group.date} className={styles.card}>
-                <div className={styles.cardHeader}>
-                  <span className={styles.name}>{group.items[0].student_name}</span>
-                  <span className={styles.date}>
-                    {new Date(group.date).toLocaleDateString('ru-RU')}
-                  </span>
+            {groupedByDate.map(group => {
+              const visibleItems = group.items.filter(exp => !hiddenIds.has(exp.explanatory_id));
+              return (
+                <div key={group.date} className={styles.card}>
+                  <div className={styles.cardHeader}>
+                    <span className={styles.name}>{visibleItems[0].student_name}</span>
+                    <span className={styles.date}>
+                      {new Date(group.date).toLocaleDateString('ru-RU')}
+                    </span>
+                  </div>
+                  <ExplanationDetails
+                    explanations={visibleItems}
+                    groupName={activeGroup || ''}
+                    onChecked={() => {
+                      hideGroup(visibleItems.map(i => i.explanatory_id));
+                      void load();
+                    }}
+                  />
                 </div>
-                <ExplanationDetails
-                  explanations={group.items}
-                  groupName={activeGroup || ''}
-                  onChecked={load}
-                />
-              </div>
-            ))}
+              );
+            })}
           </div>
         </div>
       )}

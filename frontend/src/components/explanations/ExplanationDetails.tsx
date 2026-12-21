@@ -16,6 +16,7 @@ export function ExplanationDetails({ explanations, groupName, onChecked }: Props
   const [loading, setLoading] = useState(false);
 
   const first = explanations[0];
+  const files = explanations.filter(exp => exp.file_path);
 
   const checkGroup = async (accept: boolean) => {
     setLoading(true);
@@ -26,11 +27,11 @@ export function ExplanationDetails({ explanations, groupName, onChecked }: Props
           body: JSON.stringify({ is_respect: accept ? isRespect : false }),
         });
       }
-      onChecked();
     } catch (e: unknown) {
       alert(e instanceof Error ? e.message : 'Ошибка проверки');
     } finally {
       setLoading(false);
+      onChecked();
     }
   };
 
@@ -44,10 +45,27 @@ export function ExplanationDetails({ explanations, groupName, onChecked }: Props
       <div className={styles.row}>
         <b>Дисциплины:</b>
         <ul>
-          {explanations.map((exp) => (
-            <li key={exp.explanatory_id}>
-              {exp.discipline_name}
-              {exp.file_path && (
+          {explanations.map(exp => (
+            <li key={exp.explanatory_id}>{exp.discipline_name}</li>
+          ))}
+        </ul>
+      </div>
+
+      <div className={styles.row}><b>Причина:</b> {first.cause}</div>
+      <div className={styles.row}><b>Действия:</b> {first.actions}</div>
+
+      {first.date_write && (
+        <div className={styles.row}>
+          <b>Дата написания:</b> {new Date(first.date_write).toLocaleString('ru-RU')}
+        </div>
+      )}
+
+      {files.length > 0 && (
+        <div className={styles.row}>
+          <b>Прикреплённый файл:</b>
+          <ul className={styles.filesList}>
+            {files.map(exp => (
+              <li key={exp.explanatory_id}>
                 <button
                   className={styles.fileBtn}
                   onClick={() =>
@@ -59,17 +77,9 @@ export function ExplanationDetails({ explanations, groupName, onChecked }: Props
                 >
                   <Download size={14} /> Скачать
                 </button>
-              )}
-            </li>
-          ))}
-        </ul>
-      </div>
-
-      <div className={styles.row}><b>Причина:</b> {first.cause}</div>
-      <div className={styles.row}><b>Действия:</b> {first.actions}</div>
-      {first.date_write && (
-        <div className={styles.row}>
-          <b>Дата написания:</b> {new Date(first.date_write).toLocaleString('ru-RU')}
+              </li>
+            ))}
+          </ul>
         </div>
       )}
 
