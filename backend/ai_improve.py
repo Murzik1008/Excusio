@@ -2,6 +2,8 @@ import os
 import json
 from gigachat import GigaChat
 from gigachat.models import Chat, Messages, MessagesRole
+from config import use_mocks
+from mocks import MOCK_AI_CAUSE, MOCK_AI_ACTIONS
 
 
 def _get_client() -> GigaChat:
@@ -18,7 +20,7 @@ def _get_client() -> GigaChat:
 
 def _chat_json(client: GigaChat, prompt: str) -> dict:
     chat = Chat(
-        model="GigaChat-2-Pro",
+        model="GigaChat-2-Pro",  # или "GigaChat-2"
         messages=[Messages(role=MessagesRole.USER, content=prompt)],
         response_format={
             "type": "json_schema",
@@ -36,10 +38,15 @@ def _chat_json(client: GigaChat, prompt: str) -> dict:
 
 
 def improve_cause(cause: str) -> str:
-    client = _get_client()
-    prompt = f"""Ты — помощник студента. Перепиши причину пропуска занятия в официально-деловом стиле, сохранив смысл и факты.
+    if use_mocks():
+        return MOCK_AI_CAUSE
 
-Черновик студента:
+    client = _get_client()
+    prompt = f"""Ты — студент, который пишет объяснительную записку в деканат.
+Перепиши причину пропуска занятия в официально-деловом стиле, сохранив смысл и факты.
+Текст должен быть написан от первого лица (я, мне, мной). Не упоминай себя как «студента» или «студентку».
+
+Черновик:
 {cause}
 
 Верни ответ строго в формате JSON:
@@ -48,10 +55,16 @@ def improve_cause(cause: str) -> str:
 
 
 def improve_actions(actions: str) -> str:
-    client = _get_client()
-    prompt = f"""Ты — помощник студента. Перепиши описание того, что студент предпримет для восстановления пропущенного материала, в официально-деловом стиле, сохранив смысл.
+    if use_mocks():
+        return MOCK_AI_ACTIONS
 
-Черновик студента:
+    client = _get_client()
+    prompt = f"""Ты — студент, который пишет объяснительную записку в деканат.
+Перепиши описание того, что ты предпримешь для восстановления пропущенного материала, в официально-деловом стиле, сохранив смысл.
+Текст должен быть написан от первого лица (я, мне, мной). Используй форму, как будто ты сам обязуешься что-то сделать (например: «Обязуюсь...», «Я изучил...», «Я оформлю...»).
+Не пиши от третьего лица и не используй слова «студент», «студентка».
+
+Черновик:
 {actions}
 
 Верни ответ строго в формате JSON:
