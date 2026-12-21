@@ -1,13 +1,13 @@
-import os
 import httpx
 from fastapi import APIRouter, HTTPException
 from schemas.auth import StudentLoginRequest, ExternalStudentData, TokenResponse
 from auth.core import create_access_token
 from config import use_mocks
-from mocks import MOCK_STUDENTS
+from mocks import MOCK_STUDENTS, MOCK_LOGINS
 
 EXTERNAL_AUTH_URL = "https://fv4pvk8g-5080.euw.devtunnels.ms/api/Students/verify-dormitory"
 router = APIRouter(prefix="/auth", tags=["Authentication"])
+
 
 @router.post(
     "/login_student",
@@ -21,17 +21,13 @@ router = APIRouter(prefix="/auth", tags=["Authentication"])
 )
 async def student_login(data: StudentLoginRequest):
     if use_mocks():
-        mock_student_id = 5
-        if data.login == "student1":
-            mock_student_id = 5
-        elif data.login == "student2":
-            mock_student_id = 6
-        elif data.login == "student3":
-            mock_student_id = 7
+        student_id = MOCK_LOGINS.get(data.login)
+        if student_id is None:
+            raise HTTPException(status_code=401, detail="Неверный логин или пароль")
 
-        mock = MOCK_STUDENTS[mock_student_id]
+        mock = MOCK_STUDENTS[student_id]
         external_data = ExternalStudentData(
-            id=mock_student_id,
+            id=student_id,
             fullName=mock["fullName"],
             livesInDormitory=False,
         )
