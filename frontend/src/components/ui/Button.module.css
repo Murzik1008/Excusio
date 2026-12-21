@@ -1,0 +1,16 @@
+.button {
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  font-weight: 500;
+  transition: opacity 0.2s, transform 0.1s;
+  color: var(--eva-gray-900);
+}
+.button:hover { opacity: 0.9; }
+.button:active { transform: scale(0.98); }
+.primary {
+  background: var(--eva-green-500);
+  color: var(--eva-gray-900);
+}
+.secondary { background: var(--eva-gray-400); color: var(--eva-white); }
+.danger { background: #e5484d; color: white; }
+.fullWidth { width: 100%; }
