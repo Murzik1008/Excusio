@@ -1,3 +1,4 @@
+import logging
 import os
 from fastapi import APIRouter, Depends, HTTPException, Path, BackgroundTasks
 from sqlalchemy.orm import Session
@@ -8,6 +9,8 @@ from auth.deps import get_current_head
 from models.Explanatory import Explanatory, ExplanationStatus
 from models.Head_of_department import Head_of_department
 from schemas.AdminExplanationResponse import ExplanationCheckRequest
+
+logger = logging.getLogger(__name__)
 
 router = APIRouter(prefix="/admin/explanations", tags=["Admin Explanations"])
 
@@ -31,9 +34,15 @@ def _send_excuse_status(pari_id: int, student_id: int, status_value: int | None)
             headers=headers,
             timeout=10.0,
         )
-        print(f"[excuse-status] pari={pari_id} student={student_id} status={status_value} -> {resp.status_code}")
+        logger.info(
+            "Статус отправлен в Attendance: pari=%s student=%s status=%s -> %s",
+            pari_id, student_id, status_value, resp.status_code,
+        )
     except httpx.RequestError as e:
-        print(f"[excuse-status] ERROR: {e}")
+        logger.error(
+            "Ошибка отправки статуса в Attendance (pari=%s, student=%s): %s",
+            pari_id, student_id, e,
+        )
 
 
 @router.patch(
@@ -44,7 +53,7 @@ def _send_excuse_status(pari_id: int, student_id: int, status_value: int | None)
         200: {"description": "Решение принято"},
         400: {"description": "Объяснительная уже проверена или не отправлена студентом"},
         404: {"description": "Объяснительная не найдена"},
-    }
+    },
 )
 def check_explanation(
     data: ExplanationCheckRequest,
@@ -55,9 +64,16 @@ def check_explanation(
 ):
     exp = db.query(Explanatory).filter(Explanatory.id == explanatory_id).first()
     if not exp:
+        logger.warning("Объяснительная id=%s не найдена", explanatory_id)
         raise HTTPException(status_code=404, detail="Объяснительная не найдена")
     if exp.status != ExplanationStatus.SUBMITTED:
-        raise HTTPException(status_code=400, detail="Эту объяснительную уже проверили или она еще не отправлена студентом")
+        logger.warning(
+            "Попытка проверить объяснительную id=%s в статусе %s", exp.id, exp.status.value
+        )
+        raise HTTPException(
+            status_code=400,
+            detail="Эту объяснительную уже проверили или она еще не отправлена студентом",
+        )
 
     if data.is_respect:
         exp.status = ExplanationStatus.ACCEPTED
@@ -70,7 +86,11 @@ def check_explanation(
 
     db.commit()
 
-    # Отправляем статус в фоне — ответ пользователю не ждёт внешнюю систему
+    logger.info(
+        "Зав %s принял решение по id=%s: %s (is_respect=%s)",
+        current_head.login, exp.id, exp.status.value, exp.is_respect,
+    )
+
     background_tasks.add_task(_send_excuse_status, exp.id_pari, exp.id_student, external_status)
 
     return {

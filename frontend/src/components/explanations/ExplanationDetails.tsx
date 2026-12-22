@@ -16,7 +16,15 @@ export function ExplanationDetails({ explanations, groupName, onChecked }: Props
   const [loading, setLoading] = useState(false);
 
   const first = explanations[0];
-  const files = explanations.filter(exp => exp.file_path);
+
+  // Дедупликация файлов по file_path (один файл — одна кнопка)
+  const filesMap = new Map<string, ExplanationForAdmin>();
+  explanations.forEach(exp => {
+    if (exp.file_path && !filesMap.has(exp.file_path)) {
+      filesMap.set(exp.file_path, exp);
+    }
+  });
+  const files = Array.from(filesMap.values());
 
   const checkGroup = async (accept: boolean) => {
     setLoading(true);

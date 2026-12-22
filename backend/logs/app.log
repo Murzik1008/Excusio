@@ -1,0 +1,80 @@
+2026-12-22 14:33:43 | INFO     | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-12-22 14:33:43 | INFO     | apscheduler.scheduler | Added job "scheduled_sync_job" to job store "default"
+2026-12-22 14:33:43 | INFO     | apscheduler.scheduler | Scheduler started
+2026-12-22 14:36:19 | INFO     | apscheduler.scheduler | Scheduler has been shut down
+2026-12-22 14:36:20 | INFO     | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-12-22 14:36:20 | INFO     | apscheduler.scheduler | Added job "scheduled_sync_job" to job store "default"
+2026-12-22 14:36:20 | INFO     | apscheduler.scheduler | Scheduler started
+2026-12-22 14:36:25 | INFO     | apscheduler.scheduler | Scheduler has been shut down
+2026-12-22 14:36:26 | INFO     | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-12-22 14:36:26 | INFO     | apscheduler.scheduler | Added job "scheduled_sync_job" to job store "default"
+2026-12-22 14:36:26 | INFO     | apscheduler.scheduler | Scheduler started
+2026-12-22 14:36:28 | INFO     | apscheduler.scheduler | Scheduler has been shut down
+2026-12-22 14:36:29 | INFO     | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-12-22 14:36:29 | INFO     | apscheduler.scheduler | Added job "scheduled_sync_job" to job store "default"
+2026-12-22 14:36:29 | INFO     | apscheduler.scheduler | Scheduler started
+2026-12-22 14:37:50 | INFO     | apscheduler.scheduler | Scheduler has been shut down
+2026-12-22 14:37:51 | INFO     | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-12-22 14:37:51 | INFO     | apscheduler.scheduler | Added job "scheduled_sync_job" to job store "default"
+2026-12-22 14:37:51 | INFO     | apscheduler.scheduler | Scheduler started
+2026-12-22 14:37:51 | INFO     | app | Планировщик синхронизации запущен
+2026-12-22 14:39:38 | INFO     | apscheduler.scheduler | Scheduler has been shut down
+2026-12-22 14:39:38 | INFO     | app | Планировщик синхронизации остановлен
+2026-12-22 14:39:39 | INFO     | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-12-22 14:39:39 | INFO     | apscheduler.scheduler | Added job "scheduled_sync_job" to job store "default"
+2026-12-22 14:39:39 | INFO     | apscheduler.scheduler | Scheduler started
+2026-12-22 14:39:39 | INFO     | app | Планировщик синхронизации запущен
+2026-12-22 14:46:54 | INFO     | apscheduler.scheduler | Scheduler has been shut down
+2026-12-22 14:46:54 | INFO     | app | Планировщик синхронизации остановлен
+2026-12-22 14:46:55 | INFO     | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-12-22 14:46:55 | INFO     | apscheduler.scheduler | Added job "scheduled_sync_job" to job store "default"
+2026-12-22 14:46:55 | INFO     | apscheduler.scheduler | Scheduler started
+2026-12-22 14:46:55 | INFO     | app | Планировщик синхронизации запущен
+2026-12-22 14:46:57 | INFO     | apscheduler.scheduler | Scheduler has been shut down
+2026-12-22 14:46:57 | INFO     | app | Планировщик синхронизации остановлен
+2026-12-22 14:46:58 | INFO     | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-12-22 14:46:58 | INFO     | apscheduler.scheduler | Added job "scheduled_sync_job" to job store "default"
+2026-12-22 14:46:58 | INFO     | apscheduler.scheduler | Scheduler started
+2026-12-22 14:46:58 | INFO     | app | Планировщик синхронизации запущен
+2026-12-22 14:48:06 | INFO     | apscheduler.scheduler | Scheduler has been shut down
+2026-12-22 14:48:06 | INFO     | app | Планировщик синхронизации остановлен
+2026-12-22 14:48:07 | INFO     | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-12-22 14:48:07 | INFO     | apscheduler.scheduler | Added job "scheduled_sync_job" to job store "default"
+2026-12-22 14:48:07 | INFO     | apscheduler.scheduler | Scheduler started
+2026-12-22 14:48:07 | INFO     | app | Планировщик синхронизации запущен
+2026-12-22 14:49:43 | INFO     | apscheduler.scheduler | Scheduler has been shut down
+2026-12-22 14:49:43 | INFO     | app | Планировщик синхронизации остановлен
+2026-12-22 14:49:44 | INFO     | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-12-22 14:49:44 | INFO     | apscheduler.scheduler | Added job "scheduled_sync_job" to job store "default"
+2026-12-22 14:49:44 | INFO     | apscheduler.scheduler | Scheduler started
+2026-12-22 14:49:44 | INFO     | app | Планировщик синхронизации запущен
+2026-12-22 14:54:12 | INFO     | apscheduler.scheduler | Scheduler has been shut down
+2026-12-22 14:54:12 | INFO     | app | Планировщик синхронизации остановлен
+2026-12-22 14:54:13 | INFO     | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-12-22 14:54:13 | INFO     | apscheduler.scheduler | Added job "scheduled_sync_job" to job store "default"
+2026-12-22 14:54:13 | INFO     | apscheduler.scheduler | Scheduler started
+2026-12-22 14:54:13 | INFO     | app | Планировщик синхронизации запущен
+2026-12-22 14:55:43 | INFO     | apscheduler.scheduler | Scheduler has been shut down
+2026-12-22 14:55:43 | INFO     | app | Планировщик синхронизации остановлен
+2026-12-22 14:55:44 | INFO     | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-12-22 14:55:44 | INFO     | apscheduler.scheduler | Added job "scheduled_sync_job" to job store "default"
+2026-12-22 14:55:44 | INFO     | apscheduler.scheduler | Scheduler started
+2026-12-22 14:55:44 | INFO     | app | Планировщик синхронизации запущен
+2026-12-22 14:55:56 | INFO     | apscheduler.scheduler | Scheduler has been shut down
+2026-12-22 14:55:56 | INFO     | app | Планировщик синхронизации остановлен
+2026-12-22 14:55:57 | INFO     | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-12-22 14:55:57 | INFO     | apscheduler.scheduler | Added job "scheduled_sync_job" to job store "default"
+2026-12-22 14:55:57 | INFO     | apscheduler.scheduler | Scheduler started
+2026-12-22 14:55:57 | INFO     | app | Планировщик синхронизации запущен
+2026-12-22 14:56:09 | INFO     | apscheduler.scheduler | Scheduler has been shut down
+2026-12-22 14:56:09 | INFO     | app | Планировщик синхронизации остановлен
+2026-12-22 14:56:10 | INFO     | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-12-22 14:56:10 | INFO     | apscheduler.scheduler | Added job "scheduled_sync_job" to job store "default"
+2026-12-22 14:56:10 | INFO     | apscheduler.scheduler | Scheduler started
+2026-12-22 14:56:10 | INFO     | app | Планировщик синхронизации запущен
+2026-12-22 14:57:42 | INFO     | apscheduler.scheduler | Scheduler has been shut down
+2026-12-22 14:57:42 | INFO     | app | Планировщик синхронизации остановлен
+2026-12-22 14:57:43 | INFO     | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-12-22 14:57:43 | INFO     | apscheduler.scheduler | Added job "scheduled_sync_job" to job store "default"
+2026-12-22 14:57:43 | INFO     | apscheduler.scheduler | Scheduler started
+2026-12-22 14:57:43 | INFO     | app | Планировщик синхронизации запущен

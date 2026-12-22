@@ -7,6 +7,9 @@ from models.Explanatory import Explanatory, ExplanationStatus
 from schemas.ExternalAbsenceItem import ExternalAbsenceItem
 from config import use_mocks
 from mocks import MOCK_ABSENCES
+import logging
+
+logger = logging.getLogger(__name__)
 
 router = APIRouter(prefix="/sync", tags=["Sync"])
 
@@ -14,7 +17,9 @@ EXTERNAL_ABSENCE_URL = "https://9qgkrmv3-7230.euw.devtunnels.ms/api/Attendance/a
 
 @router.post("/manual", summary="Синхронизация пропусков")
 def manual_sync(db: Session = Depends(get_db)):
+    logger.info("Ручная синхронизация запущена")
     result = fetch_and_sync_absences(db)
+    logger.info("Синхронизация завершена: %s", result)
     return {"message": "Синхронизация завершена", "details": result}
 
 def process_absences(db: Session, absences: list[ExternalAbsenceItem]):
@@ -36,14 +41,20 @@ def process_absences(db: Session, absences: list[ExternalAbsenceItem]):
 
 def fetch_and_sync_absences(db: Session):
     if use_mocks():
+        logger.info("Синхронизация: режим моков, записей=%d", len(MOCK_ABSENCES))
         absences = [ExternalAbsenceItem(**item) for item in MOCK_ABSENCES]
     else:
         today = date.today().isoformat()
-        response = httpx.get(
-            EXTERNAL_ABSENCE_URL,
-            params={"date": today},
-            timeout=10.0,
-        )
-        response.raise_for_status()
+        logger.info("Синхронизация: запрос к Attendance за %s", today)
+        try:
+            response = httpx.get(
+                EXTERNAL_ABSENCE_URL,
+                params={"date": today},
+                timeout=10.0,
+            )
+            response.raise_for_status()
+        except httpx.RequestError as e:
+            logger.error("Ошибка запроса к Attendance: %s", e)
+            raise
         absences = [ExternalAbsenceItem.model_validate(item) for item in response.json()]
     return process_absences(db, absences)

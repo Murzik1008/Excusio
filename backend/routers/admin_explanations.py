@@ -1,3 +1,4 @@
+import logging
 import os
 from collections import defaultdict
 from fastapi import APIRouter, Depends
@@ -11,6 +12,8 @@ from auth.deps import get_current_head
 from models.Explanatory import Explanatory, ExplanationStatus
 from models.Head_of_department import Head_of_department
 from schemas.AdminExplanationResponse import ExplanationForAdmin, GroupedExplanations
+
+logger = logging.getLogger(__name__)
 
 router = APIRouter(prefix="/admin/explanations", tags=["Admin Explanations"])
 
@@ -31,8 +34,9 @@ def _get_student_group(student_id: int) -> str:
         if resp.status_code == 200:
             data = resp.json()
             return data.get("groupName", "Без группы")
-    except httpx.RequestError:
-        pass
+        logger.warning("Students/group вернул %s для student=%s", resp.status_code, student_id)
+    except httpx.RequestError as e:
+        logger.error("Ошибка запроса к Students/group (student=%s): %s", student_id, e)
     return "Без группы"
 
 
@@ -45,11 +49,14 @@ def get_explanations_for_admin(
     db: Session = Depends(get_db),
     current_head: Head_of_department = Depends(get_current_head),
 ):
+    logger.info("Зав %s запросил объяснительные на проверку", current_head.login)
+
     explanations = db.query(Explanatory).filter(
         Explanatory.status == ExplanationStatus.SUBMITTED
     ).all()
 
     if not explanations:
+        logger.info("Объяснительных на проверку нет")
         return []
 
     grouped = defaultdict(list)
@@ -67,7 +74,7 @@ def get_explanations_for_admin(
             absence_date = sched_mock.get("date", "Неизвестно")
         else:
             group_name = _get_student_group(exp.id_student)
-            student_name = "Неизвестно"  # ФИО пока нет в этом эндпоинте
+            student_name = "Неизвестно"
 
             try:
                 resp = httpx.get(
@@ -78,8 +85,12 @@ def get_explanations_for_admin(
                     data = resp.json()
                     discipline_name = data.get("disciplineName", "Неизвестно")
                     absence_date = data.get("date", "Неизвестно")
-            except httpx.RequestError:
-                pass
+                else:
+                    logger.warning(
+                        "Schedule вернул %s для id_pari=%s", resp.status_code, exp.id_pari
+                    )
+            except httpx.RequestError as e:
+                logger.error("Ошибка запроса к Schedule (id_pari=%s): %s", exp.id_pari, e)
 
         item = ExplanationForAdmin(
             explanatory_id=exp.id,

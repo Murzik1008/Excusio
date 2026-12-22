@@ -4,6 +4,9 @@ from schemas.auth import StudentLoginRequest, ExternalStudentData, TokenResponse
 from auth.core import create_access_token
 from config import use_mocks
 from mocks import MOCK_STUDENTS, MOCK_LOGINS
+import logging
+
+logger = logging.getLogger(__name__)
 
 EXTERNAL_AUTH_URL = "https://fv4pvk8g-5080.euw.devtunnels.ms/api/Students/verify-dormitory"
 router = APIRouter(prefix="/auth", tags=["Authentication"])
@@ -20,9 +23,11 @@ router = APIRouter(prefix="/auth", tags=["Authentication"])
     },
 )
 async def student_login(data: StudentLoginRequest):
+    logger.info("Вход студента: %s (%s)", data.login, "мок" if use_mocks() else "реальный API")
     if use_mocks():
         student_id = MOCK_LOGINS.get(data.login)
         if student_id is None:
+            logger.warning("Неудачный вход студента (мок): %s", data.login)
             raise HTTPException(status_code=401, detail="Неверный логин или пароль")
 
         mock = MOCK_STUDENTS[student_id]
@@ -39,13 +44,17 @@ async def student_login(data: StudentLoginRequest):
                     json={"email": data.login, "password": data.password},
                     timeout=10.0,
                 )
-        except httpx.RequestError:
+        except httpx.RequestError as e:
+            logger.error("Ошибка запроса к Students: %s", e)
             raise HTTPException(status_code=503, detail="Внешняя система недоступна")
 
         if response.status_code != 200:
+            logger.warning("Неудачный вход студента: %s (status=%s)", data.login, response.status_code)
             raise HTTPException(status_code=401, detail="Неверный логин или пароль")
 
         external_data = ExternalStudentData(**response.json())
+    
+    logger.info("Студент авторизован: id=%s name=%s", external_data.id, external_data.fullName)
 
     access_token = create_access_token(data={
         "sub": str(external_data.id),
