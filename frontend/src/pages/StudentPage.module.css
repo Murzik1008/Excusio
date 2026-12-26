@@ -11,4 +11,11 @@
   gap: 0.6rem;
 }
 .date { font-weight: 600; color: var(--eva-gray-900); }
-.disciplines { list-style: none; display: flex; flex-direction: column; gap: 0.2rem; color: var(--eva-gray-700); font-size: 0.95rem; }
+.disciplines { 
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+    color: var(--eva-gray-700);
+    font-size: 0.95rem;
+}

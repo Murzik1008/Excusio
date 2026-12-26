@@ -52,9 +52,7 @@ async def submit_group_explanation(
     ).all()
 
     if len(explanations) != len(ids):
-        logger.warning(
-            "Студент %s: часть записей не найдена или уже обработана (ids=%s)", student_id, ids
-        )
+        logger.warning("Студент %s: часть записей не найдена или уже обработана (ids=%s)", student_id, ids)
         raise HTTPException(400, "Некоторые записи не найдены или уже обработаны")
 
     file_path = None
@@ -76,7 +74,7 @@ async def submit_group_explanation(
             exp.file_path = file_path
 
     db.commit()
-    logger.info("Объяснительная отправлена: ids=%s file=%s", ids, bool(file_path))
+    logger.info("Объяснительная отправлена: student=%s ids=%s file=%s", student_id, ids, bool(file_path))
 
     return {
         "message": f"Объяснительная отправлена за {len(explanations)} пар.",

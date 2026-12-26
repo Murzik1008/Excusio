@@ -4,40 +4,77 @@ from collections import defaultdict
 from fastapi import APIRouter, Depends
 from sqlalchemy.orm import Session
 import httpx
-
 from config import use_mocks
 from mocks import MOCK_STUDENTS, MOCK_SCHEDULE
 from database import get_db
 from auth.deps import get_current_head
 from models.Explanatory import Explanatory, ExplanationStatus
-from models.Head_of_department import Head_of_department
+from models.Head_of_department import HeadOfDepartment
 from schemas.AdminExplanationResponse import ExplanationForAdmin, GroupedExplanations
 
 logger = logging.getLogger(__name__)
 
 router = APIRouter(prefix="/admin/explanations", tags=["Admin Explanations"])
 
+# Базовый URL системы студентов (совпадает с student_auth.py)
+EXTERNAL_STUDENTS_BASE = "https://fv4pvk8g-5080.euw.devtunnels.ms"
+EXTERNAL_STUDENT_GROUP_URL = f"{EXTERNAL_STUDENTS_BASE}/api/Students/{{id}}/group"
+EXTERNAL_STUDENT_FULLNAME_URL = f"{EXTERNAL_STUDENTS_BASE}/api/Students/{{id}}/full-name"
+
 EXTERNAL_SCHEDULE_URL = "https://wlwm1j9s-7079.euw.devtunnels.ms/api/Schedule/{id}/info"
-EXTERNAL_STUDENT_GROUP_URL = "https://fv4pvk8g-5080.euw.devtunnels.ms/api/Students/{id}/group"
+
+
+def _external_headers() -> dict[str, str]:
+    headers = {"Accept": "application/json"}
+    api_key = os.getenv("EXTERNAL_API_KEY")
+    if api_key:
+        headers["X-Api-Key"] = api_key
+    return headers
 
 
 def _get_student_group(student_id: int) -> str:
-    api_key = os.getenv("EXTERNAL_API_KEY")
-    if not api_key:
-        return "Без группы"
     try:
         resp = httpx.get(
             EXTERNAL_STUDENT_GROUP_URL.format(id=student_id),
-            headers={"X-Api-Key": api_key, "Accept": "application/json"},
+            headers=_external_headers(),
             timeout=10.0,
         )
         if resp.status_code == 200:
-            data = resp.json()
-            return data.get("groupName", "Без группы")
+            return resp.json().get("groupName", "Без группы")
         logger.warning("Students/group вернул %s для student=%s", resp.status_code, student_id)
     except httpx.RequestError as e:
         logger.error("Ошибка запроса к Students/group (student=%s): %s", student_id, e)
     return "Без группы"
+
+
+def _get_student_full_name(student_id: int) -> str:
+    try:
+        resp = httpx.get(
+            EXTERNAL_STUDENT_FULLNAME_URL.format(id=student_id),
+            headers=_external_headers(),
+            timeout=10.0,
+        )
+        if resp.status_code == 200:
+            return resp.json().get("fullName", "Неизвестно")
+        logger.warning("Students/full-name вернул %s для student=%s", resp.status_code, student_id)
+    except httpx.RequestError as e:
+        logger.error("Ошибка запроса к Students/full-name (student=%s): %s", student_id, e)
+    return "Неизвестно"
+
+
+def _get_schedule_info(pari_id: int) -> tuple[str, str]:
+    try:
+        resp = httpx.get(
+            EXTERNAL_SCHEDULE_URL.format(id=pari_id),
+            timeout=10.0,
+        )
+        if resp.status_code == 200:
+            data = resp.json()
+            return data.get("disciplineName", "Неизвестно"), data.get("date", "Неизвестно")
+        logger.warning("Schedule вернул %s для id_pari=%s", resp.status_code, pari_id)
+    except httpx.RequestError as e:
+        logger.error("Ошибка запроса к Schedule (id_pari=%s): %s", pari_id, e)
+    return "Неизвестно", "Неизвестно"
 
 
 @router.get(
@@ -47,7 +84,7 @@ def _get_student_group(student_id: int) -> str:
 )
 def get_explanations_for_admin(
     db: Session = Depends(get_db),
-    current_head: Head_of_department = Depends(get_current_head),
+    current_head: HeadOfDepartment = Depends(get_current_head),
 ):
     logger.info("Зав %s запросил объяснительные на проверку", current_head.login)
 
@@ -62,9 +99,6 @@ def get_explanations_for_admin(
     grouped = defaultdict(list)
 
     for exp in explanations:
-        discipline_name = "Неизвестно"
-        absence_date = "Неизвестно"
-
         if use_mocks():
             student_mock = MOCK_STUDENTS.get(exp.id_student, {})
             group_name = student_mock.get("groupName", "Без группы")
@@ -74,23 +108,8 @@ def get_explanations_for_admin(
             absence_date = sched_mock.get("date", "Неизвестно")
         else:
             group_name = _get_student_group(exp.id_student)
-            student_name = "Неизвестно"
-
-            try:
-                resp = httpx.get(
-                    EXTERNAL_SCHEDULE_URL.format(id=exp.id_pari),
-                    timeout=10.0,
-                )
-                if resp.status_code == 200:
-                    data = resp.json()
-                    discipline_name = data.get("disciplineName", "Неизвестно")
-                    absence_date = data.get("date", "Неизвестно")
-                else:
-                    logger.warning(
-                        "Schedule вернул %s для id_pari=%s", resp.status_code, exp.id_pari
-                    )
-            except httpx.RequestError as e:
-                logger.error("Ошибка запроса к Schedule (id_pari=%s): %s", exp.id_pari, e)
+            student_name = _get_student_full_name(exp.id_student)
+            discipline_name, absence_date = _get_schedule_info(exp.id_pari)
 
         item = ExplanationForAdmin(
             explanatory_id=exp.id,
@@ -106,6 +125,7 @@ def get_explanations_for_admin(
         )
         grouped[group_name].append(item)
 
+    logger.info("Найдено объяснительных: %d, групп: %d", len(explanations), len(grouped))
     return [
         GroupedExplanations(group_name=group, explanations=items)
         for group, items in grouped.items()

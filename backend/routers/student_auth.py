@@ -1,10 +1,10 @@
+import logging
 import httpx
 from fastapi import APIRouter, HTTPException
 from schemas.auth import StudentLoginRequest, ExternalStudentData, TokenResponse
 from auth.core import create_access_token
 from config import use_mocks
 from mocks import MOCK_STUDENTS, MOCK_LOGINS
-import logging
 
 logger = logging.getLogger(__name__)
 
@@ -24,6 +24,7 @@ router = APIRouter(prefix="/auth", tags=["Authentication"])
 )
 async def student_login(data: StudentLoginRequest):
     logger.info("Вход студента: %s (%s)", data.login, "мок" if use_mocks() else "реальный API")
+
     if use_mocks():
         student_id = MOCK_LOGINS.get(data.login)
         if student_id is None:
@@ -53,7 +54,7 @@ async def student_login(data: StudentLoginRequest):
             raise HTTPException(status_code=401, detail="Неверный логин или пароль")
 
         external_data = ExternalStudentData(**response.json())
-    
+
     logger.info("Студент авторизован: id=%s name=%s", external_data.id, external_data.fullName)
 
     access_token = create_access_token(data={

@@ -52,7 +52,9 @@ def improve_cause(cause: str) -> str:
 
 Верни ответ строго в формате JSON:
 {{"text": "стилизованная причина"}}"""
-        return _chat_json(client, prompt)["text"]
+        result = _chat_json(client, prompt)["text"]
+        logger.info("AI-стилизация причины завершена")
+        return result
     except Exception as e:
         logger.error("GigaChat недоступен (improve_cause): %s", e)
         raise
@@ -72,7 +74,9 @@ def improve_actions(actions: str) -> str:
 
 Верни ответ строго в формате JSON:
 {{"text": "стилизованные действия"}}"""
-        return _chat_json(client, prompt)["text"]
+        result = _chat_json(client, prompt)["text"]
+        logger.info("AI-стилизация действий завершена")
+        return result
     except Exception as e:
         logger.error("GigaChat недоступен (improve_actions): %s", e)
         raise

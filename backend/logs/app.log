@@ -1,80 +1,1076 @@
-2026-12-22 14:33:43 | INFO     | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
-2026-12-22 14:33:43 | INFO     | apscheduler.scheduler | Added job "scheduled_sync_job" to job store "default"
-2026-12-22 14:33:43 | INFO     | apscheduler.scheduler | Scheduler started
-2026-12-22 14:36:19 | INFO     | apscheduler.scheduler | Scheduler has been shut down
-2026-12-22 14:36:20 | INFO     | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
-2026-12-22 14:36:20 | INFO     | apscheduler.scheduler | Added job "scheduled_sync_job" to job store "default"
-2026-12-22 14:36:20 | INFO     | apscheduler.scheduler | Scheduler started
-2026-12-22 14:36:25 | INFO     | apscheduler.scheduler | Scheduler has been shut down
-2026-12-22 14:36:26 | INFO     | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
-2026-12-22 14:36:26 | INFO     | apscheduler.scheduler | Added job "scheduled_sync_job" to job store "default"
-2026-12-22 14:36:26 | INFO     | apscheduler.scheduler | Scheduler started
-2026-12-22 14:36:28 | INFO     | apscheduler.scheduler | Scheduler has been shut down
-2026-12-22 14:36:29 | INFO     | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
-2026-12-22 14:36:29 | INFO     | apscheduler.scheduler | Added job "scheduled_sync_job" to job store "default"
-2026-12-22 14:36:29 | INFO     | apscheduler.scheduler | Scheduler started
-2026-12-22 14:37:50 | INFO     | apscheduler.scheduler | Scheduler has been shut down
-2026-12-22 14:37:51 | INFO     | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
-2026-12-22 14:37:51 | INFO     | apscheduler.scheduler | Added job "scheduled_sync_job" to job store "default"
-2026-12-22 14:37:51 | INFO     | apscheduler.scheduler | Scheduler started
-2026-12-22 14:37:51 | INFO     | app | Планировщик синхронизации запущен
-2026-12-22 14:39:38 | INFO     | apscheduler.scheduler | Scheduler has been shut down
-2026-12-22 14:39:38 | INFO     | app | Планировщик синхронизации остановлен
-2026-12-22 14:39:39 | INFO     | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
-2026-12-22 14:39:39 | INFO     | apscheduler.scheduler | Added job "scheduled_sync_job" to job store "default"
-2026-12-22 14:39:39 | INFO     | apscheduler.scheduler | Scheduler started
-2026-12-22 14:39:39 | INFO     | app | Планировщик синхронизации запущен
-2026-12-22 14:46:54 | INFO     | apscheduler.scheduler | Scheduler has been shut down
-2026-12-22 14:46:54 | INFO     | app | Планировщик синхронизации остановлен
-2026-12-22 14:46:55 | INFO     | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
-2026-12-22 14:46:55 | INFO     | apscheduler.scheduler | Added job "scheduled_sync_job" to job store "default"
-2026-12-22 14:46:55 | INFO     | apscheduler.scheduler | Scheduler started
-2026-12-22 14:46:55 | INFO     | app | Планировщик синхронизации запущен
-2026-12-22 14:46:57 | INFO     | apscheduler.scheduler | Scheduler has been shut down
-2026-12-22 14:46:57 | INFO     | app | Планировщик синхронизации остановлен
-2026-12-22 14:46:58 | INFO     | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
-2026-12-22 14:46:58 | INFO     | apscheduler.scheduler | Added job "scheduled_sync_job" to job store "default"
-2026-12-22 14:46:58 | INFO     | apscheduler.scheduler | Scheduler started
-2026-12-22 14:46:58 | INFO     | app | Планировщик синхронизации запущен
-2026-12-22 14:48:06 | INFO     | apscheduler.scheduler | Scheduler has been shut down
-2026-12-22 14:48:06 | INFO     | app | Планировщик синхронизации остановлен
-2026-12-22 14:48:07 | INFO     | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
-2026-12-22 14:48:07 | INFO     | apscheduler.scheduler | Added job "scheduled_sync_job" to job store "default"
-2026-12-22 14:48:07 | INFO     | apscheduler.scheduler | Scheduler started
-2026-12-22 14:48:07 | INFO     | app | Планировщик синхронизации запущен
-2026-12-22 14:49:43 | INFO     | apscheduler.scheduler | Scheduler has been shut down
-2026-12-22 14:49:43 | INFO     | app | Планировщик синхронизации остановлен
-2026-12-22 14:49:44 | INFO     | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
-2026-12-22 14:49:44 | INFO     | apscheduler.scheduler | Added job "scheduled_sync_job" to job store "default"
-2026-12-22 14:49:44 | INFO     | apscheduler.scheduler | Scheduler started
-2026-12-22 14:49:44 | INFO     | app | Планировщик синхронизации запущен
-2026-12-22 14:54:12 | INFO     | apscheduler.scheduler | Scheduler has been shut down
-2026-12-22 14:54:12 | INFO     | app | Планировщик синхронизации остановлен
-2026-12-22 14:54:13 | INFO     | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
-2026-12-22 14:54:13 | INFO     | apscheduler.scheduler | Added job "scheduled_sync_job" to job store "default"
-2026-12-22 14:54:13 | INFO     | apscheduler.scheduler | Scheduler started
-2026-12-22 14:54:13 | INFO     | app | Планировщик синхронизации запущен
-2026-12-22 14:55:43 | INFO     | apscheduler.scheduler | Scheduler has been shut down
-2026-12-22 14:55:43 | INFO     | app | Планировщик синхронизации остановлен
-2026-12-22 14:55:44 | INFO     | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
-2026-12-22 14:55:44 | INFO     | apscheduler.scheduler | Added job "scheduled_sync_job" to job store "default"
-2026-12-22 14:55:44 | INFO     | apscheduler.scheduler | Scheduler started
-2026-12-22 14:55:44 | INFO     | app | Планировщик синхронизации запущен
-2026-12-22 14:55:56 | INFO     | apscheduler.scheduler | Scheduler has been shut down
-2026-12-22 14:55:56 | INFO     | app | Планировщик синхронизации остановлен
-2026-12-22 14:55:57 | INFO     | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
-2026-12-22 14:55:57 | INFO     | apscheduler.scheduler | Added job "scheduled_sync_job" to job store "default"
-2026-12-22 14:55:57 | INFO     | apscheduler.scheduler | Scheduler started
-2026-12-22 14:55:57 | INFO     | app | Планировщик синхронизации запущен
-2026-12-22 14:56:09 | INFO     | apscheduler.scheduler | Scheduler has been shut down
-2026-12-22 14:56:09 | INFO     | app | Планировщик синхронизации остановлен
-2026-12-22 14:56:10 | INFO     | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
-2026-12-22 14:56:10 | INFO     | apscheduler.scheduler | Added job "scheduled_sync_job" to job store "default"
-2026-12-22 14:56:10 | INFO     | apscheduler.scheduler | Scheduler started
-2026-12-22 14:56:10 | INFO     | app | Планировщик синхронизации запущен
-2026-12-22 14:57:42 | INFO     | apscheduler.scheduler | Scheduler has been shut down
-2026-12-22 14:57:42 | INFO     | app | Планировщик синхронизации остановлен
-2026-12-22 14:57:43 | INFO     | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
-2026-12-22 14:57:43 | INFO     | apscheduler.scheduler | Added job "scheduled_sync_job" to job store "default"
-2026-12-22 14:57:43 | INFO     | apscheduler.scheduler | Scheduler started
-2026-12-22 14:57:43 | INFO     | app | Планировщик синхронизации запущен
+2026-12-22 15:15:49 | INFO     | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-12-22 15:15:49 | INFO     | apscheduler.scheduler | Added job "scheduled_sync_job" to job store "default"
+2026-12-22 15:15:49 | INFO     | apscheduler.scheduler | Scheduler started
+2026-12-22 15:15:49 | INFO     | app | Планировщик синхронизации запущен
+2026-12-22 15:15:53 | INFO     | routers.get_skip | Cинхронизация запущена
+2026-12-22 15:15:53 | INFO     | routers.get_skip | Синхронизация: режим моков, записей=5
+2026-12-22 15:15:53 | INFO     | routers.get_skip | Обработано записей: 5, добавлено: 0, пропущено (дубли): 5
+2026-12-22 15:15:53 | INFO     | routers.get_skip | Синхронизация завершена: {'added': 0}
+2026-12-22 15:16:27 | INFO     | routers.student_auth | Вход студента: student1 (мок)
+2026-12-22 15:16:27 | INFO     | routers.student_auth | Студент авторизован: id=5 name=Иванов Иван Иванович
+2026-12-22 15:16:27 | INFO     | routers.student_explanations | Студент 5 запросил свои объяснительные
+2026-12-22 15:16:27 | INFO     | routers.student_explanations | Студент 5: найдено черновиков/отклонённых: 3
+2026-12-22 15:16:27 | INFO     | routers.student_explanations | Возвращено записей: 3
+2026-12-22 15:16:27 | INFO     | routers.student_explanations | Студент 5 запросил свои объяснительные
+2026-12-22 15:16:27 | INFO     | routers.student_explanations | Студент 5: найдено черновиков/отклонённых: 3
+2026-12-22 15:16:27 | INFO     | routers.student_explanations | Возвращено записей: 3
+2026-12-22 15:16:51 | INFO     | ai_improve | AI-стилизация причины запрошена
+2026-12-22 15:16:51 | INFO     | httpx | HTTP Request: POST https://ngw.devices.sberbank.ru:9443/api/v2/oauth "HTTP/1.1 200 OK"
+2026-12-22 15:16:52 | INFO     | httpx | HTTP Request: POST https://api.giga.chat/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 15:16:52 | INFO     | ai_improve | AI-стилизация причины завершена
+2026-12-22 15:18:18 | INFO     | ai_improve | AI-стилизация действий запрошена
+2026-12-22 15:18:18 | INFO     | httpx | HTTP Request: POST https://ngw.devices.sberbank.ru:9443/api/v2/oauth "HTTP/1.1 200 OK"
+2026-12-22 15:18:20 | INFO     | httpx | HTTP Request: POST https://api.giga.chat/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 15:18:20 | INFO     | ai_improve | AI-стилизация действий завершена
+2026-12-22 15:18:26 | INFO     | routers.submit_explanation | Студент 5 отправляет объяснительную ids=[80, 81]
+2026-12-22 15:18:26 | INFO     | routers.submit_explanation | Объяснительная отправлена: student=5 ids=[80, 81] file=False
+2026-12-22 15:18:26 | INFO     | routers.student_explanations | Студент 5 запросил свои объяснительные
+2026-12-22 15:18:26 | INFO     | routers.student_explanations | Студент 5: найдено черновиков/отклонённых: 1
+2026-12-22 15:18:26 | INFO     | routers.student_explanations | Возвращено записей: 1
+2026-12-22 15:19:02 | INFO     | routers.head_auth | Вход зава: admin
+2026-12-22 15:19:02 | WARNING  | routers.head_auth | Неудачный вход зава: admin
+2026-12-22 15:19:09 | INFO     | routers.head_auth | Вход зава: admin
+2026-12-22 15:19:09 | WARNING  | routers.head_auth | Неудачный вход зава: admin
+2026-12-22 15:19:12 | INFO     | routers.head_auth | Вход зава: admin
+2026-12-22 15:19:12 | WARNING  | routers.head_auth | Неудачный вход зава: admin
+2026-12-22 15:19:18 | INFO     | routers.head_auth | Вход зава: admin
+2026-12-22 15:19:18 | WARNING  | routers.head_auth | Неудачный вход зава: admin
+2026-12-22 15:19:41 | INFO     | routers.head_auth | Вход зава: admin
+2026-12-22 15:19:41 | INFO     | routers.head_auth | Зав авторизован: id=1 login=admin
+2026-12-22 15:19:41 | INFO     | routers.admin_explanations | Зав admin запросил объяснительные на проверку
+2026-12-22 15:19:41 | INFO     | routers.admin_explanations | Найдено объяснительных: 2, групп: 1
+2026-12-22 15:19:41 | INFO     | routers.admin_explanations | Зав admin запросил объяснительные на проверку
+2026-12-22 15:19:41 | INFO     | routers.admin_explanations | Найдено объяснительных: 2, групп: 1
+2026-12-22 15:19:52 | INFO     | routers.check_explanation | Зав admin принял решение по id=80: REJECTED (is_respect=False)
+2026-12-22 15:19:52 | INFO     | routers.check_explanation | Зав admin принял решение по id=81: REJECTED (is_respect=False)
+2026-12-22 15:19:52 | INFO     | routers.admin_explanations | Зав admin запросил объяснительные на проверку
+2026-12-22 15:19:52 | INFO     | routers.admin_explanations | Объяснительных на проверку нет
+2026-12-22 15:20:03 | ERROR    | routers.check_explanation | Ошибка отправки статуса в Attendance (pari=3, student=5): The read operation timed out
+2026-12-22 15:20:03 | ERROR    | routers.check_explanation | Ошибка отправки статуса в Attendance (pari=4, student=5): The read operation timed out
+2026-12-23 12:21:59 | WARNING  | apscheduler.executors.default | Run time of job "scheduled_sync_job (trigger: cron[hour='0', minute='0'], next run at: 2026-12-23 00:00:00 +05)" was missed by 12:21:59.390737
+2026-12-23 16:15:36 | INFO     | routers.head_auth | Вход зава: admin
+2026-12-23 16:15:36 | WARNING  | routers.head_auth | Неудачный вход зава: admin
+2026-12-23 16:15:42 | INFO     | routers.head_auth | Вход зава: admin
+2026-12-23 16:15:42 | INFO     | routers.head_auth | Зав авторизован: id=1 login=admin
+2026-12-23 16:15:42 | INFO     | routers.admin_explanations | Зав admin запросил объяснительные на проверку
+2026-12-23 16:15:42 | INFO     | routers.admin_explanations | Объяснительных на проверку нет
+2026-12-23 16:15:42 | INFO     | routers.admin_explanations | Зав admin запросил объяснительные на проверку
+2026-12-23 16:15:42 | INFO     | routers.admin_explanations | Объяснительных на проверку нет
+2026-12-23 16:16:09 | INFO     | routers.student_auth | Вход студента: student1 (мок)
+2026-12-23 16:16:09 | INFO     | routers.student_auth | Студент авторизован: id=5 name=Иванов Иван Иванович
+2026-12-23 16:16:09 | INFO     | routers.student_explanations | Студент 5 запросил свои объяснительные
+2026-12-23 16:16:09 | INFO     | routers.student_explanations | Студент 5: найдено черновиков/отклонённых: 3
+2026-12-23 16:16:09 | INFO     | routers.student_explanations | Возвращено записей: 3
+2026-12-23 16:16:09 | INFO     | routers.student_explanations | Студент 5 запросил свои объяснительные
+2026-12-23 16:16:09 | INFO     | routers.student_explanations | Студент 5: найдено черновиков/отклонённых: 3
+2026-12-23 16:16:09 | INFO     | routers.student_explanations | Возвращено записей: 3
+2026-12-23 16:16:17 | INFO     | routers.submit_explanation | Студент 5 отправляет объяснительную ids=[82]
+2026-12-23 16:16:17 | INFO     | routers.submit_explanation | Объяснительная отправлена: student=5 ids=[82] file=False
+2026-12-23 16:16:17 | INFO     | routers.student_explanations | Студент 5 запросил свои объяснительные
+2026-12-23 16:16:17 | INFO     | routers.student_explanations | Студент 5: найдено черновиков/отклонённых: 2
+2026-12-23 16:16:17 | INFO     | routers.student_explanations | Возвращено записей: 2
+2026-12-23 16:16:43 | INFO     | routers.head_auth | Вход зава: admin
+2026-12-23 16:16:43 | INFO     | routers.head_auth | Зав авторизован: id=1 login=admin
+2026-12-23 16:16:43 | INFO     | routers.admin_explanations | Зав admin запросил объяснительные на проверку
+2026-12-23 16:16:43 | INFO     | routers.admin_explanations | Найдено объяснительных: 1, групп: 1
+2026-12-23 16:16:43 | INFO     | routers.admin_explanations | Зав admin запросил объяснительные на проверку
+2026-12-23 16:16:43 | INFO     | routers.admin_explanations | Найдено объяснительных: 1, групп: 1
+2026-12-23 16:16:44 | INFO     | routers.check_explanation | Зав admin принял решение по id=82: REJECTED (is_respect=False)
+2026-12-23 16:16:44 | INFO     | routers.admin_explanations | Зав admin запросил объяснительные на проверку
+2026-12-23 16:16:44 | INFO     | routers.admin_explanations | Объяснительных на проверку нет
+2026-12-23 16:16:56 | ERROR    | routers.check_explanation | Ошибка отправки статуса в Attendance (pari=14, student=5): The read operation timed out
+2026-12-23 16:18:17 | INFO     | routers.head_auth | Вход зава: admin
+2026-12-23 16:18:17 | INFO     | routers.head_auth | Зав авторизован: id=1 login=admin
+2026-12-23 16:18:31 | WARNING  | routers.check_explanation | Попытка проверить объяснительную id=82 в статусе REJECTED
+2026-12-23 19:34:33 | INFO     | apscheduler.scheduler | Scheduler has been shut down
+2026-12-23 19:34:33 | INFO     | app | Планировщик синхронизации остановлен
+2026-12-23 19:34:34 | INFO     | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-12-23 19:34:34 | INFO     | apscheduler.scheduler | Added job "scheduled_sync_job" to job store "default"
+2026-12-23 19:34:34 | INFO     | apscheduler.scheduler | Scheduler started
+2026-12-23 19:34:34 | INFO     | app | Планировщик синхронизации запущен
+2026-12-23 19:35:08 | INFO     | apscheduler.scheduler | Scheduler has been shut down
+2026-12-23 19:35:08 | INFO     | app | Планировщик синхронизации остановлен
+2026-12-23 19:35:08 | INFO     | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-12-23 19:35:08 | INFO     | apscheduler.scheduler | Added job "scheduled_sync_job" to job store "default"
+2026-12-23 19:35:08 | INFO     | apscheduler.scheduler | Scheduler started
+2026-12-23 19:35:08 | INFO     | app | Планировщик синхронизации запущен
+2026-12-23 19:35:32 | INFO     | apscheduler.scheduler | Scheduler has been shut down
+2026-12-23 19:35:32 | INFO     | app | Планировщик синхронизации остановлен
+2026-12-23 19:35:33 | INFO     | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-12-23 19:35:33 | INFO     | apscheduler.scheduler | Added job "scheduled_sync_job" to job store "default"
+2026-12-23 19:35:33 | INFO     | apscheduler.scheduler | Scheduler started
+2026-12-23 19:35:33 | INFO     | app | Планировщик синхронизации запущен
+2026-12-23 19:35:52 | INFO     | apscheduler.scheduler | Scheduler has been shut down
+2026-12-23 19:35:52 | INFO     | app | Планировщик синхронизации остановлен
+2026-12-23 19:35:53 | INFO     | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-12-23 19:35:53 | INFO     | apscheduler.scheduler | Added job "scheduled_sync_job" to job store "default"
+2026-12-23 19:35:53 | INFO     | apscheduler.scheduler | Scheduler started
+2026-12-23 19:35:53 | INFO     | app | Планировщик синхронизации запущен
+2026-12-23 21:49:03 | INFO     | apscheduler.scheduler | Scheduler has been shut down
+2026-12-23 21:49:03 | INFO     | app | Планировщик синхронизации остановлен
+2026-12-23 21:49:04 | INFO     | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-12-23 21:49:04 | INFO     | apscheduler.scheduler | Added job "scheduled_sync_job" to job store "default"
+2026-12-23 21:49:04 | INFO     | apscheduler.scheduler | Scheduler started
+2026-12-23 21:49:04 | INFO     | app | Планировщик синхронизации запущен
+2026-12-23 21:53:56 | INFO     | apscheduler.scheduler | Scheduler has been shut down
+2026-12-23 21:53:56 | INFO     | app | Планировщик синхронизации остановлен
+2026-12-23 21:53:57 | INFO     | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-12-23 21:53:57 | INFO     | apscheduler.scheduler | Added job "scheduled_sync_job" to job store "default"
+2026-12-23 21:53:57 | INFO     | apscheduler.scheduler | Scheduler started
+2026-12-23 21:53:57 | INFO     | app | Планировщик синхронизации запущен
+2026-12-23 21:54:21 | INFO     | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-12-23 21:54:21 | INFO     | routers.admin_explanations | Зав admin запросил объяснительные на проверку
+2026-12-23 21:54:21 | INFO     | routers.admin_explanations | Найдено объяснительных: 1, групп: 1
+2026-12-23 21:54:21 | INFO     | httpx | HTTP Request: GET http://testserver/admin/explanations "HTTP/1.1 200 OK"
+2026-12-23 21:54:21 | INFO     | routers.check_explanation | Зав admin принял решение по id=1: ACCEPTED (is_respect=True)
+2026-12-23 21:54:21 | INFO     | httpx | HTTP Request: PATCH http://testserver/admin/explanations/1/check "HTTP/1.1 200 OK"
+2026-12-23 21:54:34 | ERROR    | routers.check_explanation | Ошибка отправки статуса в Attendance (pari=4, student=5): The read operation timed out
+2026-12-23 21:54:34 | INFO     | routers.check_explanation | Зав admin принял решение по id=1: REJECTED (is_respect=False)
+2026-12-23 21:54:34 | INFO     | httpx | HTTP Request: PATCH http://testserver/admin/explanations/1/check "HTTP/1.1 200 OK"
+2026-12-23 21:54:45 | ERROR    | routers.check_explanation | Ошибка отправки статуса в Attendance (pari=4, student=5): The read operation timed out
+2026-12-23 21:54:45 | WARNING  | routers.check_explanation | Попытка проверить объяснительную id=1 в статусе ACCEPTED
+2026-12-23 21:54:45 | INFO     | httpx | HTTP Request: PATCH http://testserver/admin/explanations/1/check "HTTP/1.1 400 Bad Request"
+2026-12-23 21:54:45 | INFO     | httpx | HTTP Request: GET http://testserver/admin/explanations "HTTP/1.1 403 Forbidden"
+2026-12-23 21:54:45 | INFO     | httpx | HTTP Request: POST http://testserver/student/explanations/improve-cause "HTTP/1.1 200 OK"
+2026-12-23 21:54:45 | INFO     | httpx | HTTP Request: POST http://testserver/student/explanations/improve-actions "HTTP/1.1 200 OK"
+2026-12-23 21:54:45 | INFO     | httpx | HTTP Request: POST http://testserver/student/explanations/improve-cause "HTTP/1.1 503 Service Unavailable"
+2026-12-23 21:54:45 | INFO     | routers.student_auth | Вход студента: student1 (мок)
+2026-12-23 21:54:45 | INFO     | routers.student_auth | Студент авторизован: id=5 name=Иванов Иван Иванович
+2026-12-23 21:54:45 | INFO     | httpx | HTTP Request: POST http://testserver/auth/login_student "HTTP/1.1 200 OK"
+2026-12-23 21:54:45 | INFO     | routers.student_auth | Вход студента: student1 (мок)
+2026-12-23 21:54:45 | INFO     | routers.student_auth | Студент авторизован: id=5 name=Иванов Иван Иванович
+2026-12-23 21:54:45 | INFO     | httpx | HTTP Request: POST http://testserver/auth/login_student "HTTP/1.1 200 OK"
+2026-12-23 21:54:45 | INFO     | routers.student_auth | Вход студента: unknown (мок)
+2026-12-23 21:54:45 | WARNING  | routers.student_auth | Неудачный вход студента (мок): unknown
+2026-12-23 21:54:45 | INFO     | httpx | HTTP Request: POST http://testserver/auth/login_student "HTTP/1.1 401 Unauthorized"
+2026-12-23 21:54:45 | INFO     | routers.student_auth | Вход студента:  (мок)
+2026-12-23 21:54:45 | WARNING  | routers.student_auth | Неудачный вход студента (мок): 
+2026-12-23 21:54:45 | INFO     | httpx | HTTP Request: POST http://testserver/auth/login_student "HTTP/1.1 401 Unauthorized"
+2026-12-23 21:54:45 | INFO     | routers.student_explanations | Студент 5 запросил свои объяснительные
+2026-12-23 21:54:45 | INFO     | routers.student_explanations | Студент 5: найдено черновиков/отклонённых: 2
+2026-12-23 21:54:45 | INFO     | routers.student_explanations | Возвращено записей: 2
+2026-12-23 21:54:45 | INFO     | httpx | HTTP Request: GET http://testserver/student/explanations/my-drafts "HTTP/1.1 200 OK"
+2026-12-23 21:54:45 | INFO     | routers.submit_explanation | Студент 5 отправляет объяснительную ids=[1, 2]
+2026-12-23 21:54:45 | INFO     | routers.submit_explanation | Сохранён файл: uploads/99489116-606e-4ff9-9828-a8a47dfc2524.png
+2026-12-23 21:54:45 | INFO     | routers.submit_explanation | Объяснительная отправлена: student=5 ids=[1, 2] file=True
+2026-12-23 21:54:45 | INFO     | httpx | HTTP Request: PATCH http://testserver/student/explanations/submit-group "HTTP/1.1 200 OK"
+2026-12-23 21:54:45 | INFO     | httpx | HTTP Request: PATCH http://testserver/student/explanations/submit-group "HTTP/1.1 422 Unprocessable Entity"
+2026-12-23 21:54:45 | INFO     | routers.submit_explanation | Студент 5 отправляет объяснительную ids=[99]
+2026-12-23 21:54:45 | WARNING  | routers.submit_explanation | Студент 5: часть записей не найдена или уже обработана (ids=[99])
+2026-12-23 21:54:45 | INFO     | httpx | HTTP Request: PATCH http://testserver/student/explanations/submit-group "HTTP/1.1 400 Bad Request"
+2026-12-23 21:54:45 | INFO     | routers.get_skip | Cинхронизация запущена
+2026-12-23 21:54:45 | INFO     | routers.get_skip | Синхронизация: режим моков, записей=2
+2026-12-23 21:54:45 | INFO     | routers.get_skip | Обработано записей: 2, добавлено: 2, пропущено (дубли): 0
+2026-12-23 21:54:45 | INFO     | routers.get_skip | Синхронизация завершена: {'added': 2}
+2026-12-23 21:54:45 | INFO     | httpx | HTTP Request: POST http://testserver/sync/manual "HTTP/1.1 200 OK"
+2026-12-23 21:54:45 | INFO     | routers.get_skip | Cинхронизация запущена
+2026-12-23 21:54:45 | INFO     | routers.get_skip | Синхронизация: режим моков, записей=1
+2026-12-23 21:54:45 | INFO     | routers.get_skip | Обработано записей: 1, добавлено: 0, пропущено (дубли): 1
+2026-12-23 21:54:45 | INFO     | routers.get_skip | Синхронизация завершена: {'added': 0}
+2026-12-23 21:54:45 | INFO     | httpx | HTTP Request: POST http://testserver/sync/manual "HTTP/1.1 200 OK"
+2026-12-23 21:54:45 | INFO     | routers.get_skip | Cинхронизация запущена
+2026-12-23 21:54:45 | INFO     | routers.get_skip | Синхронизация: запрос к Attendance за 2026-12-23
+2026-12-23 21:54:45 | ERROR    | routers.get_skip | Ошибка запроса к Attendance: timeout
+2026-12-23 21:54:45 | ERROR    | app | Необработанная ошибка при запросе /sync/manual: timeout
+Traceback (most recent call last):
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/starlette/middleware/errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/fastapi/telemetry/_asgi.py", line 164, in __call__
+    await self.app(scope, receive, send)
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/fastapi/_body_limit.py", line 80, in __call__
+    await self.app(scope, receive, send)
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/starlette/middleware/cors.py", line 91, in __call__
+    await self.simple_response(scope, receive, send, request_headers=headers)
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/starlette/middleware/cors.py", line 149, in simple_response
+    await self.app(scope, receive, send)
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/starlette/middleware/exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/starlette/routing.py", line 683, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/fastapi/routing.py", line 2965, in app
+    await route.handle(scope, receive, send)
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/fastapi/routing.py", line 1922, in handle
+    await self.original_router.handle(scope, receive, send)
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/fastapi/routing.py", line 3051, in handle
+    await included_router._handle_selected(scope, receive, send)
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/fastapi/routing.py", line 1951, in _handle_selected
+    await original_route.handle(scope, receive, send)
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/fastapi/routing.py", line 1379, in handle
+    await effective_context.app(scope, receive, send)
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/fastapi/routing.py", line 179, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/fastapi/routing.py", line 165, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/fastapi/routing.py", line 769, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/fastapi/routing.py", line 390, in run_endpoint_function
+    return await run_in_threadpool(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+        _run_sync_endpoint, function=dependant.call, arguments=values
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/starlette/concurrency.py", line 34, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/anyio/to_thread.py", line 65, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        func, args, abandon_on_cancel=abandon_on_cancel, limiter=limiter
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/anyio/_backends/_asyncio.py", line 2779, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/anyio/_backends/_asyncio.py", line 1124, in run
+    result = context.run(func, *args)
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/fastapi/telemetry/_api.py", line 251, in _run_sync_endpoint
+    return function(**arguments)
+  File "/home/murzik/projects/excusio/backend/routers/get_skip.py", line 23, in manual_sync
+    result = fetch_and_sync_absences(db)
+  File "/home/murzik/projects/excusio/backend/routers/get_skip.py", line 59, in fetch_and_sync_absences
+    response = httpx.get(
+        EXTERNAL_ABSENCE_URL,
+        params={"date": today},
+        timeout=10.0,
+    )
+  File "/home/murzik/projects/excusio/backend/tests/test_sync_api.py", line 63, in raise_error
+    raise httpx.RequestError("timeout")
+httpx.RequestError: timeout
+2026-12-23 21:54:45 | INFO     | httpx | HTTP Request: POST http://testserver/sync/manual "HTTP/1.1 500 Internal Server Error"
+2026-12-23 22:24:26 | INFO     | apscheduler.scheduler | Scheduler has been shut down
+2026-12-23 22:24:26 | INFO     | app | Планировщик синхронизации остановлен
+2026-12-23 22:24:26 | INFO     | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-12-23 22:24:26 | INFO     | apscheduler.scheduler | Added job "scheduled_sync_job" to job store "default"
+2026-12-23 22:24:26 | INFO     | apscheduler.scheduler | Scheduler started
+2026-12-23 22:24:26 | INFO     | app | Планировщик синхронизации запущен
+2026-12-23 22:24:37 | INFO     | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-12-23 22:24:37 | INFO     | routers.admin_explanations | Зав admin запросил объяснительные на проверку
+2026-12-23 22:24:37 | INFO     | routers.admin_explanations | Найдено объяснительных: 1, групп: 1
+2026-12-23 22:24:37 | INFO     | httpx | HTTP Request: GET http://testserver/admin/explanations "HTTP/1.1 200 OK"
+2026-12-23 22:24:37 | INFO     | routers.check_explanation | Зав admin принял решение по id=1: ACCEPTED (is_respect=True)
+2026-12-23 22:24:37 | INFO     | httpx | HTTP Request: PATCH http://testserver/admin/explanations/1/check "HTTP/1.1 200 OK"
+2026-12-23 22:24:49 | ERROR    | routers.check_explanation | Ошибка отправки статуса в Attendance (pari=4, student=5): The read operation timed out
+2026-12-23 22:24:49 | INFO     | routers.check_explanation | Зав admin принял решение по id=1: REJECTED (is_respect=False)
+2026-12-23 22:24:49 | INFO     | httpx | HTTP Request: PATCH http://testserver/admin/explanations/1/check "HTTP/1.1 200 OK"
+2026-12-23 22:24:59 | ERROR    | routers.check_explanation | Ошибка отправки статуса в Attendance (pari=4, student=5): The read operation timed out
+2026-12-23 22:24:59 | WARNING  | routers.check_explanation | Попытка проверить объяснительную id=1 в статусе ACCEPTED
+2026-12-23 22:24:59 | INFO     | httpx | HTTP Request: PATCH http://testserver/admin/explanations/1/check "HTTP/1.1 400 Bad Request"
+2026-12-23 22:24:59 | INFO     | httpx | HTTP Request: GET http://testserver/admin/explanations "HTTP/1.1 403 Forbidden"
+2026-12-23 22:24:59 | INFO     | httpx | HTTP Request: POST http://testserver/student/explanations/improve-cause "HTTP/1.1 200 OK"
+2026-12-23 22:24:59 | INFO     | httpx | HTTP Request: POST http://testserver/student/explanations/improve-actions "HTTP/1.1 200 OK"
+2026-12-23 22:24:59 | INFO     | httpx | HTTP Request: POST http://testserver/student/explanations/improve-cause "HTTP/1.1 503 Service Unavailable"
+2026-12-23 22:24:59 | INFO     | routers.student_auth | Вход студента: student1 (мок)
+2026-12-23 22:24:59 | INFO     | routers.student_auth | Студент авторизован: id=5 name=Иванов Иван Иванович
+2026-12-23 22:24:59 | INFO     | httpx | HTTP Request: POST http://testserver/auth/login_student "HTTP/1.1 200 OK"
+2026-12-23 22:24:59 | INFO     | routers.student_auth | Вход студента: student1 (мок)
+2026-12-23 22:24:59 | INFO     | routers.student_auth | Студент авторизован: id=5 name=Иванов Иван Иванович
+2026-12-23 22:24:59 | INFO     | httpx | HTTP Request: POST http://testserver/auth/login_student "HTTP/1.1 200 OK"
+2026-12-23 22:24:59 | INFO     | routers.student_auth | Вход студента: unknown (мок)
+2026-12-23 22:24:59 | WARNING  | routers.student_auth | Неудачный вход студента (мок): unknown
+2026-12-23 22:24:59 | INFO     | httpx | HTTP Request: POST http://testserver/auth/login_student "HTTP/1.1 401 Unauthorized"
+2026-12-23 22:24:59 | INFO     | routers.student_auth | Вход студента:  (мок)
+2026-12-23 22:24:59 | WARNING  | routers.student_auth | Неудачный вход студента (мок): 
+2026-12-23 22:24:59 | INFO     | httpx | HTTP Request: POST http://testserver/auth/login_student "HTTP/1.1 401 Unauthorized"
+2026-12-23 22:24:59 | INFO     | routers.student_explanations | Студент 5 запросил свои объяснительные
+2026-12-23 22:24:59 | INFO     | routers.student_explanations | Студент 5: найдено черновиков/отклонённых: 2
+2026-12-23 22:24:59 | INFO     | routers.student_explanations | Возвращено записей: 2
+2026-12-23 22:24:59 | INFO     | httpx | HTTP Request: GET http://testserver/student/explanations/my-drafts "HTTP/1.1 200 OK"
+2026-12-23 22:24:59 | INFO     | routers.submit_explanation | Студент 5 отправляет объяснительную ids=[1, 2]
+2026-12-23 22:24:59 | INFO     | routers.submit_explanation | Сохранён файл: uploads/4cf154cb-0187-480e-9514-c2e4d62b3794.png
+2026-12-23 22:24:59 | INFO     | routers.submit_explanation | Объяснительная отправлена: student=5 ids=[1, 2] file=True
+2026-12-23 22:24:59 | INFO     | httpx | HTTP Request: PATCH http://testserver/student/explanations/submit-group "HTTP/1.1 200 OK"
+2026-12-23 22:24:59 | INFO     | httpx | HTTP Request: PATCH http://testserver/student/explanations/submit-group "HTTP/1.1 422 Unprocessable Entity"
+2026-12-23 22:24:59 | INFO     | routers.submit_explanation | Студент 5 отправляет объяснительную ids=[99]
+2026-12-23 22:24:59 | WARNING  | routers.submit_explanation | Студент 5: часть записей не найдена или уже обработана (ids=[99])
+2026-12-23 22:24:59 | INFO     | httpx | HTTP Request: PATCH http://testserver/student/explanations/submit-group "HTTP/1.1 400 Bad Request"
+2026-12-23 22:24:59 | INFO     | routers.get_skip | Ручная синхронизация запущена
+2026-12-23 22:24:59 | INFO     | routers.get_skip | Синхронизация: режим моков, записей=2
+2026-12-23 22:24:59 | INFO     | routers.get_skip | Обработано записей: 2, добавлено: 2, пропущено (дубли): 0
+2026-12-23 22:24:59 | INFO     | routers.get_skip | Синхронизация завершена: {'added': 2}
+2026-12-23 22:24:59 | INFO     | httpx | HTTP Request: POST http://testserver/sync/manual "HTTP/1.1 200 OK"
+2026-12-23 22:24:59 | INFO     | routers.get_skip | Ручная синхронизация запущена
+2026-12-23 22:24:59 | INFO     | routers.get_skip | Синхронизация: режим моков, записей=1
+2026-12-23 22:24:59 | INFO     | routers.get_skip | Обработано записей: 1, добавлено: 0, пропущено (дубли): 1
+2026-12-23 22:24:59 | INFO     | routers.get_skip | Синхронизация завершена: {'added': 0}
+2026-12-23 22:24:59 | INFO     | httpx | HTTP Request: POST http://testserver/sync/manual "HTTP/1.1 200 OK"
+2026-12-23 22:24:59 | INFO     | routers.get_skip | Ручная синхронизация запущена
+2026-12-23 22:24:59 | INFO     | routers.get_skip | Синхронизация: запрос к Attendance за 2026-12-23
+2026-12-23 22:24:59 | ERROR    | routers.get_skip | Ошибка запроса к Attendance: timeout
+2026-12-23 22:24:59 | ERROR    | routers.get_skip | Синхронизация не удалась: timeout
+2026-12-23 22:24:59 | INFO     | httpx | HTTP Request: POST http://testserver/sync/manual "HTTP/1.1 503 Service Unavailable"
+2026-12-24 00:00:00 | INFO     | apscheduler.executors.default | Running job "scheduled_sync_job (trigger: cron[hour='0', minute='0'], next run at: 2026-12-24 00:00:00 +05)" (scheduled at 2026-12-24 00:00:00+05:00)
+2026-12-24 00:00:00 | INFO     | app | Запуск автоматической синхронизации
+2026-12-24 00:00:00 | INFO     | routers.get_skip | Синхронизация: режим моков, записей=5
+2026-12-24 00:00:00 | INFO     | routers.get_skip | Обработано записей: 5, добавлено: 0, пропущено (дубли): 5
+2026-12-24 00:00:00 | INFO     | app | Автоматическая синхронизация завершена: {'added': 0}
+2026-12-24 00:00:00 | INFO     | apscheduler.executors.default | Job "scheduled_sync_job (trigger: cron[hour='0', minute='0'], next run at: 2026-12-25 00:00:00 +05)" executed successfully
+2026-12-24 14:19:11 | INFO     | apscheduler.scheduler | Scheduler has been shut down
+2026-12-24 14:19:11 | INFO     | app | Планировщик синхронизации остановлен
+2026-12-24 14:19:12 | INFO     | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-12-24 14:19:12 | INFO     | apscheduler.scheduler | Added job "scheduled_sync_job" to job store "default"
+2026-12-24 14:19:12 | INFO     | apscheduler.scheduler | Scheduler started
+2026-12-24 14:19:12 | INFO     | app | Планировщик синхронизации запущен
+2026-12-24 14:37:41 | INFO     | apscheduler.scheduler | Scheduler has been shut down
+2026-12-24 14:37:41 | INFO     | app | Планировщик синхронизации остановлен
+2026-12-24 14:37:42 | INFO     | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-12-24 14:37:42 | INFO     | apscheduler.scheduler | Added job "scheduled_sync_job" to job store "default"
+2026-12-24 14:37:42 | INFO     | apscheduler.scheduler | Scheduler started
+2026-12-24 14:37:42 | INFO     | app | Планировщик синхронизации запущен
+2026-12-24 14:39:28 | INFO     | apscheduler.scheduler | Scheduler has been shut down
+2026-12-24 14:39:28 | INFO     | app | Планировщик синхронизации остановлен
+2026-12-24 14:39:28 | INFO     | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-12-24 14:39:29 | INFO     | apscheduler.scheduler | Added job "scheduled_sync_job" to job store "default"
+2026-12-24 14:39:29 | INFO     | apscheduler.scheduler | Scheduler started
+2026-12-24 14:39:29 | INFO     | app | Планировщик синхронизации запущен
+2026-12-24 14:40:42 | INFO     | apscheduler.scheduler | Scheduler has been shut down
+2026-12-24 14:40:42 | INFO     | app | Планировщик синхронизации остановлен
+2026-12-24 14:40:43 | INFO     | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-12-24 14:40:43 | INFO     | apscheduler.scheduler | Added job "scheduled_sync_job" to job store "default"
+2026-12-24 14:40:43 | INFO     | apscheduler.scheduler | Scheduler started
+2026-12-24 14:40:43 | INFO     | app | Планировщик синхронизации запущен
+2026-12-24 15:50:25 | INFO     | apscheduler.scheduler | Scheduler has been shut down
+2026-12-24 15:50:25 | INFO     | app | Планировщик синхронизации остановлен
+2026-12-24 15:57:03 | INFO     | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-12-24 15:57:03 | INFO     | apscheduler.scheduler | Added job "scheduled_sync_job" to job store "default"
+2026-12-24 15:57:03 | INFO     | apscheduler.scheduler | Scheduler started
+2026-12-24 15:57:03 | INFO     | app | Планировщик синхронизации запущен
+2026-12-24 15:57:07 | INFO     | apscheduler.scheduler | Scheduler has been shut down
+2026-12-24 15:57:07 | INFO     | app | Планировщик синхронизации остановлен
+2026-12-24 15:57:08 | INFO     | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-12-24 15:57:08 | INFO     | apscheduler.scheduler | Added job "scheduled_sync_job" to job store "default"
+2026-12-24 15:57:08 | INFO     | apscheduler.scheduler | Scheduler started
+2026-12-24 15:57:08 | INFO     | app | Планировщик синхронизации запущен
+2026-12-24 16:38:52 | INFO     | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-12-24 16:39:23 | INFO     | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-12-24 16:41:46 | INFO     | apscheduler.scheduler | Scheduler has been shut down
+2026-12-24 16:41:46 | INFO     | app | Планировщик синхронизации остановлен
+2026-12-24 16:41:47 | INFO     | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-12-24 16:41:47 | INFO     | apscheduler.scheduler | Added job "scheduled_sync_job" to job store "default"
+2026-12-24 16:41:47 | INFO     | apscheduler.scheduler | Scheduler started
+2026-12-24 16:41:47 | INFO     | app | Планировщик синхронизации запущен
+2026-12-24 16:42:17 | INFO     | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-12-24 16:42:17 | INFO     | routers.admin_explanations | Зав admin запросил объяснительные на проверку
+2026-12-24 16:42:17 | INFO     | routers.admin_explanations | Найдено объяснительных: 1, групп: 1
+2026-12-24 16:42:17 | INFO     | httpx | HTTP Request: GET http://testserver/admin/explanations "HTTP/1.1 200 OK"
+2026-12-24 16:42:17 | INFO     | routers.check_explanation | Зав admin принял решение по id=1: ACCEPTED (is_respect=True)
+2026-12-24 16:42:17 | INFO     | httpx | HTTP Request: PATCH http://testserver/admin/explanations/1/check "HTTP/1.1 200 OK"
+2026-12-24 16:42:29 | ERROR    | routers.check_explanation | Ошибка отправки статуса в Attendance (pari=4, student=5): The read operation timed out
+2026-12-24 16:42:29 | INFO     | routers.check_explanation | Зав admin принял решение по id=1: REJECTED (is_respect=False)
+2026-12-24 16:42:29 | INFO     | httpx | HTTP Request: PATCH http://testserver/admin/explanations/1/check "HTTP/1.1 200 OK"
+2026-12-24 16:42:32 | INFO     | httpx | HTTP Request: PATCH https://9qgkrmv3-7230.euw.devtunnels.ms/api/Attendance/excuse-status "HTTP/1.1 200 OK"
+2026-12-24 16:42:32 | INFO     | routers.check_explanation | Статус отправлен в Attendance: pari=4 student=5 status=None -> 200
+2026-12-24 16:42:32 | WARNING  | routers.check_explanation | Попытка проверить объяснительную id=1 в статусе ACCEPTED
+2026-12-24 16:42:32 | INFO     | httpx | HTTP Request: PATCH http://testserver/admin/explanations/1/check "HTTP/1.1 400 Bad Request"
+2026-12-24 16:42:32 | INFO     | httpx | HTTP Request: GET http://testserver/admin/explanations "HTTP/1.1 403 Forbidden"
+2026-12-24 16:42:32 | INFO     | httpx | HTTP Request: POST http://testserver/student/explanations/improve-cause "HTTP/1.1 200 OK"
+2026-12-24 16:42:32 | INFO     | httpx | HTTP Request: POST http://testserver/student/explanations/improve-actions "HTTP/1.1 200 OK"
+2026-12-24 16:42:32 | INFO     | httpx | HTTP Request: POST http://testserver/student/explanations/improve-cause "HTTP/1.1 503 Service Unavailable"
+2026-12-24 16:42:32 | INFO     | routers.student_auth | Вход студента: student1 (мок)
+2026-12-24 16:42:32 | INFO     | routers.student_auth | Студент авторизован: id=5 name=Иванов Иван Иванович
+2026-12-24 16:42:32 | INFO     | httpx | HTTP Request: POST http://testserver/auth/login_student "HTTP/1.1 200 OK"
+2026-12-24 16:42:32 | INFO     | routers.student_auth | Вход студента: student1 (мок)
+2026-12-24 16:42:32 | INFO     | routers.student_auth | Студент авторизован: id=5 name=Иванов Иван Иванович
+2026-12-24 16:42:32 | INFO     | httpx | HTTP Request: POST http://testserver/auth/login_student "HTTP/1.1 200 OK"
+2026-12-24 16:42:32 | INFO     | routers.student_auth | Вход студента: unknown (мок)
+2026-12-24 16:42:32 | WARNING  | routers.student_auth | Неудачный вход студента (мок): unknown
+2026-12-24 16:42:32 | INFO     | httpx | HTTP Request: POST http://testserver/auth/login_student "HTTP/1.1 401 Unauthorized"
+2026-12-24 16:42:32 | INFO     | routers.student_auth | Вход студента:  (мок)
+2026-12-24 16:42:32 | WARNING  | routers.student_auth | Неудачный вход студента (мок): 
+2026-12-24 16:42:32 | INFO     | httpx | HTTP Request: POST http://testserver/auth/login_student "HTTP/1.1 401 Unauthorized"
+2026-12-24 16:42:32 | INFO     | routers.student_explanations | Студент 5 запросил свои объяснительные
+2026-12-24 16:42:32 | INFO     | routers.student_explanations | Студент 5: найдено черновиков/отклонённых: 2
+2026-12-24 16:42:32 | INFO     | routers.student_explanations | Возвращено записей: 2
+2026-12-24 16:42:32 | INFO     | httpx | HTTP Request: GET http://testserver/student/explanations/my-drafts "HTTP/1.1 200 OK"
+2026-12-24 16:42:32 | INFO     | routers.submit_explanation | Студент 5 отправляет объяснительную ids=[1, 2]
+2026-12-24 16:42:32 | INFO     | routers.submit_explanation | Сохранён файл: uploads/8508c1e0-7b43-48f3-b41c-1afe536c97ff.png
+2026-12-24 16:42:32 | INFO     | routers.submit_explanation | Объяснительная отправлена: student=5 ids=[1, 2] file=True
+2026-12-24 16:42:32 | INFO     | httpx | HTTP Request: PATCH http://testserver/student/explanations/submit-group "HTTP/1.1 200 OK"
+2026-12-24 16:42:32 | INFO     | httpx | HTTP Request: PATCH http://testserver/student/explanations/submit-group "HTTP/1.1 422 Unprocessable Entity"
+2026-12-24 16:42:32 | INFO     | routers.submit_explanation | Студент 5 отправляет объяснительную ids=[99]
+2026-12-24 16:42:32 | WARNING  | routers.submit_explanation | Студент 5: часть записей не найдена или уже обработана (ids=[99])
+2026-12-24 16:42:32 | INFO     | httpx | HTTP Request: PATCH http://testserver/student/explanations/submit-group "HTTP/1.1 400 Bad Request"
+2026-12-24 16:42:32 | INFO     | routers.get_skip | Ручная синхронизация запущена
+2026-12-24 16:42:32 | INFO     | routers.get_skip | Синхронизация: режим моков, записей=2
+2026-12-24 16:42:32 | INFO     | routers.get_skip | Обработано записей: 2, добавлено: 2, пропущено (дубли): 0
+2026-12-24 16:42:32 | INFO     | routers.get_skip | Синхронизация завершена: {'added': 2}
+2026-12-24 16:42:32 | INFO     | httpx | HTTP Request: POST http://testserver/sync/manual "HTTP/1.1 200 OK"
+2026-12-24 16:42:32 | INFO     | routers.get_skip | Ручная синхронизация запущена
+2026-12-24 16:42:32 | INFO     | routers.get_skip | Синхронизация: режим моков, записей=1
+2026-12-24 16:42:32 | INFO     | routers.get_skip | Обработано записей: 1, добавлено: 0, пропущено (дубли): 1
+2026-12-24 16:42:32 | INFO     | routers.get_skip | Синхронизация завершена: {'added': 0}
+2026-12-24 16:42:32 | INFO     | httpx | HTTP Request: POST http://testserver/sync/manual "HTTP/1.1 200 OK"
+2026-12-24 16:42:32 | INFO     | routers.get_skip | Ручная синхронизация запущена
+2026-12-24 16:42:32 | INFO     | routers.get_skip | Синхронизация: запрос к Attendance за 2026-12-24
+2026-12-24 16:42:32 | ERROR    | routers.get_skip | Ошибка запроса к Attendance: timeout
+2026-12-24 16:42:32 | ERROR    | routers.get_skip | Синхронизация не удалась: timeout
+2026-12-24 16:42:32 | INFO     | httpx | HTTP Request: POST http://testserver/sync/manual "HTTP/1.1 503 Service Unavailable"
+2026-12-24 16:45:04 | INFO     | apscheduler.scheduler | Scheduler has been shut down
+2026-12-24 16:45:04 | INFO     | app | Планировщик синхронизации остановлен
+2026-12-24 16:45:05 | INFO     | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-12-24 16:45:05 | INFO     | apscheduler.scheduler | Added job "scheduled_sync_job" to job store "default"
+2026-12-24 16:45:05 | INFO     | apscheduler.scheduler | Scheduler started
+2026-12-24 16:45:05 | INFO     | app | Планировщик синхронизации запущен
+2026-12-24 16:51:52 | INFO     | apscheduler.scheduler | Scheduler has been shut down
+2026-12-24 16:51:52 | INFO     | app | Планировщик синхронизации остановлен
+2026-12-24 16:51:53 | INFO     | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-12-24 16:51:53 | INFO     | apscheduler.scheduler | Added job "scheduled_sync_job" to job store "default"
+2026-12-24 16:51:53 | INFO     | apscheduler.scheduler | Scheduler started
+2026-12-24 16:51:53 | INFO     | app | Планировщик синхронизации запущен
+2026-12-25 01:59:34 | WARNING  | apscheduler.executors.default | Run time of job "scheduled_sync_job (trigger: cron[hour='0', minute='0'], next run at: 2026-12-25 00:00:00 +05)" was missed by 1:59:34.035075
+2026-12-25 14:51:22 | INFO     | routers.student_auth | Вход студента: student1 (мок)
+2026-12-25 14:51:22 | INFO     | routers.student_auth | Студент авторизован: id=5 name=Иванов Иван Иванович
+2026-12-25 14:51:23 | INFO     | routers.student_explanations | Студент 5 запросил свои объяснительные
+2026-12-25 14:51:23 | INFO     | routers.student_explanations | Студент 5: найдено черновиков/отклонённых: 3
+2026-12-25 14:51:23 | INFO     | routers.student_explanations | Возвращено записей: 3
+2026-12-25 14:51:23 | INFO     | routers.student_explanations | Студент 5 запросил свои объяснительные
+2026-12-25 14:51:23 | INFO     | routers.student_explanations | Студент 5: найдено черновиков/отклонённых: 3
+2026-12-25 14:51:23 | INFO     | routers.student_explanations | Возвращено записей: 3
+2026-12-25 15:52:57 | INFO     | routers.head_auth | Вход зава: admin
+2026-12-25 15:52:57 | INFO     | routers.head_auth | Зав авторизован: id=1 login=admin
+2026-12-25 15:52:57 | INFO     | routers.admin_explanations | Зав admin запросил объяснительные на проверку
+2026-12-25 15:52:57 | INFO     | routers.admin_explanations | Объяснительных на проверку нет
+2026-12-25 15:52:57 | INFO     | routers.admin_explanations | Зав admin запросил объяснительные на проверку
+2026-12-25 15:52:57 | INFO     | routers.admin_explanations | Объяснительных на проверку нет
+2026-12-25 15:53:12 | INFO     | routers.student_auth | Вход студента: student1 (мок)
+2026-12-25 15:53:12 | INFO     | routers.student_auth | Студент авторизован: id=5 name=Иванов Иван Иванович
+2026-12-25 15:53:12 | INFO     | routers.student_explanations | Студент 5 запросил свои объяснительные
+2026-12-25 15:53:12 | INFO     | routers.student_explanations | Студент 5: найдено черновиков/отклонённых: 3
+2026-12-25 15:53:12 | INFO     | routers.student_explanations | Возвращено записей: 3
+2026-12-25 15:53:12 | INFO     | routers.student_explanations | Студент 5 запросил свои объяснительные
+2026-12-25 15:53:12 | INFO     | routers.student_explanations | Студент 5: найдено черновиков/отклонённых: 3
+2026-12-25 15:53:12 | INFO     | routers.student_explanations | Возвращено записей: 3
+2026-12-25 15:53:24 | INFO     | ai_improve | AI-стилизация причины запрошена
+2026-12-25 15:53:24 | ERROR    | ai_improve | GigaChat недоступен (improve_cause): [Errno -3] Temporary failure in name resolution
+2026-12-25 15:53:24 | ERROR    | routers.ai | AI-сервис недоступен (improve-cause): [Errno -3] Temporary failure in name resolution
+Traceback (most recent call last):
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpx/_transports/default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpx/_transports/default.py", line 250, in handle_request
+    resp = self._pool.handle_request(req)
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpcore/_sync/connection_pool.py", line 256, in handle_request
+    raise exc from None
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpcore/_sync/connection_pool.py", line 236, in handle_request
+    response = connection.handle_request(
+        pool_request.request
+    )
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpcore/_sync/connection.py", line 101, in handle_request
+    raise exc
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpcore/_sync/connection.py", line 78, in handle_request
+    stream = self._connect(request)
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpcore/_sync/connection.py", line 124, in _connect
+    stream = self._network_backend.connect_tcp(**kwargs)
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpcore/_backends/sync.py", line 207, in connect_tcp
+    with map_exceptions(exc_map):
+         ~~~~~~~~~~~~~~^^^^^^^^^
+  File "/usr/lib/python3.14/contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpcore/_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: [Errno -3] Temporary failure in name resolution
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/murzik/projects/excusio/backend/routers/ai.py", line 25, in improve_cause_endpoint
+    return ImproveTextResponse(text=improve_cause(data.text))
+                                    ~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/home/murzik/projects/excusio/backend/ai_improve.py", line 55, in improve_cause
+    result = _chat_json(client, prompt)["text"]
+             ~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/home/murzik/projects/excusio/backend/ai_improve.py", line 37, in _chat_json
+    response = client.chat(chat)
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/gigachat/resources/chat.py", line 46, in __call__
+    return self._base_client._chat(payload)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/gigachat/retry.py", line 53, in wrapper
+    return func(self, *args, **kwargs)
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/gigachat/authentication.py", line 76, in wrapper
+    auth_client._update_token()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/gigachat/client.py", line 480, in _update_token
+    self._access_token = auth.auth_sync(
+                         ~~~~~~~~~~~~~~^
+        self._auth_client,
+        ^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        scope=self._settings.scope,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/gigachat/api/auth.py", line 63, in auth_sync
+    response = client.request(**kwargs)
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpx/_client.py", line 825, in request
+    return self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpx/_client.py", line 914, in send
+    response = self._send_handling_auth(
+        request,
+    ...<2 lines>...
+        history=[],
+    )
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpx/_client.py", line 942, in _send_handling_auth
+    response = self._send_handling_redirects(
+        request,
+        follow_redirects=follow_redirects,
+        history=history,
+    )
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpx/_client.py", line 979, in _send_handling_redirects
+    response = self._send_single_request(request)
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpx/_client.py", line 1014, in _send_single_request
+    response = transport.handle_request(request)
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpx/_transports/default.py", line 249, in handle_request
+    with map_httpcore_exceptions():
+         ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpx/_transports/default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: [Errno -3] Temporary failure in name resolution
+2026-12-25 15:53:29 | INFO     | ai_improve | AI-стилизация причины запрошена
+2026-12-25 15:53:29 | ERROR    | ai_improve | GigaChat недоступен (improve_cause): [Errno -3] Temporary failure in name resolution
+2026-12-25 15:53:29 | ERROR    | routers.ai | AI-сервис недоступен (improve-cause): [Errno -3] Temporary failure in name resolution
+Traceback (most recent call last):
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpx/_transports/default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpx/_transports/default.py", line 250, in handle_request
+    resp = self._pool.handle_request(req)
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpcore/_sync/connection_pool.py", line 256, in handle_request
+    raise exc from None
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpcore/_sync/connection_pool.py", line 236, in handle_request
+    response = connection.handle_request(
+        pool_request.request
+    )
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpcore/_sync/connection.py", line 101, in handle_request
+    raise exc
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpcore/_sync/connection.py", line 78, in handle_request
+    stream = self._connect(request)
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpcore/_sync/connection.py", line 124, in _connect
+    stream = self._network_backend.connect_tcp(**kwargs)
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpcore/_backends/sync.py", line 207, in connect_tcp
+    with map_exceptions(exc_map):
+         ~~~~~~~~~~~~~~^^^^^^^^^
+  File "/usr/lib/python3.14/contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpcore/_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: [Errno -3] Temporary failure in name resolution
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/murzik/projects/excusio/backend/routers/ai.py", line 25, in improve_cause_endpoint
+    return ImproveTextResponse(text=improve_cause(data.text))
+                                    ~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/home/murzik/projects/excusio/backend/ai_improve.py", line 55, in improve_cause
+    result = _chat_json(client, prompt)["text"]
+             ~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/home/murzik/projects/excusio/backend/ai_improve.py", line 37, in _chat_json
+    response = client.chat(chat)
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/gigachat/resources/chat.py", line 46, in __call__
+    return self._base_client._chat(payload)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/gigachat/retry.py", line 53, in wrapper
+    return func(self, *args, **kwargs)
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/gigachat/authentication.py", line 76, in wrapper
+    auth_client._update_token()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/gigachat/client.py", line 480, in _update_token
+    self._access_token = auth.auth_sync(
+                         ~~~~~~~~~~~~~~^
+        self._auth_client,
+        ^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        scope=self._settings.scope,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/gigachat/api/auth.py", line 63, in auth_sync
+    response = client.request(**kwargs)
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpx/_client.py", line 825, in request
+    return self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpx/_client.py", line 914, in send
+    response = self._send_handling_auth(
+        request,
+    ...<2 lines>...
+        history=[],
+    )
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpx/_client.py", line 942, in _send_handling_auth
+    response = self._send_handling_redirects(
+        request,
+        follow_redirects=follow_redirects,
+        history=history,
+    )
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpx/_client.py", line 979, in _send_handling_redirects
+    response = self._send_single_request(request)
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpx/_client.py", line 1014, in _send_single_request
+    response = transport.handle_request(request)
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpx/_transports/default.py", line 249, in handle_request
+    with map_httpcore_exceptions():
+         ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpx/_transports/default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: [Errno -3] Temporary failure in name resolution
+2026-12-25 15:53:29 | INFO     | ai_improve | AI-стилизация причины запрошена
+2026-12-25 15:53:29 | ERROR    | ai_improve | GigaChat недоступен (improve_cause): [Errno -3] Temporary failure in name resolution
+2026-12-25 15:53:29 | ERROR    | routers.ai | AI-сервис недоступен (improve-cause): [Errno -3] Temporary failure in name resolution
+Traceback (most recent call last):
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpx/_transports/default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpx/_transports/default.py", line 250, in handle_request
+    resp = self._pool.handle_request(req)
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpcore/_sync/connection_pool.py", line 256, in handle_request
+    raise exc from None
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpcore/_sync/connection_pool.py", line 236, in handle_request
+    response = connection.handle_request(
+        pool_request.request
+    )
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpcore/_sync/connection.py", line 101, in handle_request
+    raise exc
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpcore/_sync/connection.py", line 78, in handle_request
+    stream = self._connect(request)
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpcore/_sync/connection.py", line 124, in _connect
+    stream = self._network_backend.connect_tcp(**kwargs)
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpcore/_backends/sync.py", line 207, in connect_tcp
+    with map_exceptions(exc_map):
+         ~~~~~~~~~~~~~~^^^^^^^^^
+  File "/usr/lib/python3.14/contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpcore/_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: [Errno -3] Temporary failure in name resolution
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/murzik/projects/excusio/backend/routers/ai.py", line 25, in improve_cause_endpoint
+    return ImproveTextResponse(text=improve_cause(data.text))
+                                    ~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/home/murzik/projects/excusio/backend/ai_improve.py", line 55, in improve_cause
+    result = _chat_json(client, prompt)["text"]
+             ~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/home/murzik/projects/excusio/backend/ai_improve.py", line 37, in _chat_json
+    response = client.chat(chat)
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/gigachat/resources/chat.py", line 46, in __call__
+    return self._base_client._chat(payload)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/gigachat/retry.py", line 53, in wrapper
+    return func(self, *args, **kwargs)
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/gigachat/authentication.py", line 76, in wrapper
+    auth_client._update_token()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/gigachat/client.py", line 480, in _update_token
+    self._access_token = auth.auth_sync(
+                         ~~~~~~~~~~~~~~^
+        self._auth_client,
+        ^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        scope=self._settings.scope,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/gigachat/api/auth.py", line 63, in auth_sync
+    response = client.request(**kwargs)
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpx/_client.py", line 825, in request
+    return self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpx/_client.py", line 914, in send
+    response = self._send_handling_auth(
+        request,
+    ...<2 lines>...
+        history=[],
+    )
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpx/_client.py", line 942, in _send_handling_auth
+    response = self._send_handling_redirects(
+        request,
+        follow_redirects=follow_redirects,
+        history=history,
+    )
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpx/_client.py", line 979, in _send_handling_redirects
+    response = self._send_single_request(request)
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpx/_client.py", line 1014, in _send_single_request
+    response = transport.handle_request(request)
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpx/_transports/default.py", line 249, in handle_request
+    with map_httpcore_exceptions():
+         ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpx/_transports/default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: [Errno -3] Temporary failure in name resolution
+2026-12-25 15:53:30 | INFO     | ai_improve | AI-стилизация причины запрошена
+2026-12-25 15:53:30 | ERROR    | ai_improve | GigaChat недоступен (improve_cause): [Errno -3] Temporary failure in name resolution
+2026-12-25 15:53:30 | ERROR    | routers.ai | AI-сервис недоступен (improve-cause): [Errno -3] Temporary failure in name resolution
+Traceback (most recent call last):
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpx/_transports/default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpx/_transports/default.py", line 250, in handle_request
+    resp = self._pool.handle_request(req)
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpcore/_sync/connection_pool.py", line 256, in handle_request
+    raise exc from None
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpcore/_sync/connection_pool.py", line 236, in handle_request
+    response = connection.handle_request(
+        pool_request.request
+    )
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpcore/_sync/connection.py", line 101, in handle_request
+    raise exc
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpcore/_sync/connection.py", line 78, in handle_request
+    stream = self._connect(request)
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpcore/_sync/connection.py", line 124, in _connect
+    stream = self._network_backend.connect_tcp(**kwargs)
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpcore/_backends/sync.py", line 207, in connect_tcp
+    with map_exceptions(exc_map):
+         ~~~~~~~~~~~~~~^^^^^^^^^
+  File "/usr/lib/python3.14/contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpcore/_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: [Errno -3] Temporary failure in name resolution
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/murzik/projects/excusio/backend/routers/ai.py", line 25, in improve_cause_endpoint
+    return ImproveTextResponse(text=improve_cause(data.text))
+                                    ~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/home/murzik/projects/excusio/backend/ai_improve.py", line 55, in improve_cause
+    result = _chat_json(client, prompt)["text"]
+             ~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/home/murzik/projects/excusio/backend/ai_improve.py", line 37, in _chat_json
+    response = client.chat(chat)
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/gigachat/resources/chat.py", line 46, in __call__
+    return self._base_client._chat(payload)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/gigachat/retry.py", line 53, in wrapper
+    return func(self, *args, **kwargs)
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/gigachat/authentication.py", line 76, in wrapper
+    auth_client._update_token()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/gigachat/client.py", line 480, in _update_token
+    self._access_token = auth.auth_sync(
+                         ~~~~~~~~~~~~~~^
+        self._auth_client,
+        ^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        scope=self._settings.scope,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/gigachat/api/auth.py", line 63, in auth_sync
+    response = client.request(**kwargs)
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpx/_client.py", line 825, in request
+    return self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpx/_client.py", line 914, in send
+    response = self._send_handling_auth(
+        request,
+    ...<2 lines>...
+        history=[],
+    )
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpx/_client.py", line 942, in _send_handling_auth
+    response = self._send_handling_redirects(
+        request,
+        follow_redirects=follow_redirects,
+        history=history,
+    )
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpx/_client.py", line 979, in _send_handling_redirects
+    response = self._send_single_request(request)
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpx/_client.py", line 1014, in _send_single_request
+    response = transport.handle_request(request)
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpx/_transports/default.py", line 249, in handle_request
+    with map_httpcore_exceptions():
+         ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpx/_transports/default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: [Errno -3] Temporary failure in name resolution
+2026-12-25 15:53:30 | INFO     | ai_improve | AI-стилизация причины запрошена
+2026-12-25 15:53:30 | ERROR    | ai_improve | GigaChat недоступен (improve_cause): [Errno -3] Temporary failure in name resolution
+2026-12-25 15:53:30 | ERROR    | routers.ai | AI-сервис недоступен (improve-cause): [Errno -3] Temporary failure in name resolution
+Traceback (most recent call last):
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpx/_transports/default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpx/_transports/default.py", line 250, in handle_request
+    resp = self._pool.handle_request(req)
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpcore/_sync/connection_pool.py", line 256, in handle_request
+    raise exc from None
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpcore/_sync/connection_pool.py", line 236, in handle_request
+    response = connection.handle_request(
+        pool_request.request
+    )
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpcore/_sync/connection.py", line 101, in handle_request
+    raise exc
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpcore/_sync/connection.py", line 78, in handle_request
+    stream = self._connect(request)
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpcore/_sync/connection.py", line 124, in _connect
+    stream = self._network_backend.connect_tcp(**kwargs)
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpcore/_backends/sync.py", line 207, in connect_tcp
+    with map_exceptions(exc_map):
+         ~~~~~~~~~~~~~~^^^^^^^^^
+  File "/usr/lib/python3.14/contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpcore/_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: [Errno -3] Temporary failure in name resolution
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/murzik/projects/excusio/backend/routers/ai.py", line 25, in improve_cause_endpoint
+    return ImproveTextResponse(text=improve_cause(data.text))
+                                    ~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/home/murzik/projects/excusio/backend/ai_improve.py", line 55, in improve_cause
+    result = _chat_json(client, prompt)["text"]
+             ~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/home/murzik/projects/excusio/backend/ai_improve.py", line 37, in _chat_json
+    response = client.chat(chat)
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/gigachat/resources/chat.py", line 46, in __call__
+    return self._base_client._chat(payload)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/gigachat/retry.py", line 53, in wrapper
+    return func(self, *args, **kwargs)
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/gigachat/authentication.py", line 76, in wrapper
+    auth_client._update_token()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/gigachat/client.py", line 480, in _update_token
+    self._access_token = auth.auth_sync(
+                         ~~~~~~~~~~~~~~^
+        self._auth_client,
+        ^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        scope=self._settings.scope,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/gigachat/api/auth.py", line 63, in auth_sync
+    response = client.request(**kwargs)
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpx/_client.py", line 825, in request
+    return self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpx/_client.py", line 914, in send
+    response = self._send_handling_auth(
+        request,
+    ...<2 lines>...
+        history=[],
+    )
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpx/_client.py", line 942, in _send_handling_auth
+    response = self._send_handling_redirects(
+        request,
+        follow_redirects=follow_redirects,
+        history=history,
+    )
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpx/_client.py", line 979, in _send_handling_redirects
+    response = self._send_single_request(request)
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpx/_client.py", line 1014, in _send_single_request
+    response = transport.handle_request(request)
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpx/_transports/default.py", line 249, in handle_request
+    with map_httpcore_exceptions():
+         ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpx/_transports/default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: [Errno -3] Temporary failure in name resolution
+2026-12-25 15:53:30 | INFO     | ai_improve | AI-стилизация причины запрошена
+2026-12-25 15:53:30 | ERROR    | ai_improve | GigaChat недоступен (improve_cause): [Errno -3] Temporary failure in name resolution
+2026-12-25 15:53:30 | ERROR    | routers.ai | AI-сервис недоступен (improve-cause): [Errno -3] Temporary failure in name resolution
+Traceback (most recent call last):
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpx/_transports/default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpx/_transports/default.py", line 250, in handle_request
+    resp = self._pool.handle_request(req)
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpcore/_sync/connection_pool.py", line 256, in handle_request
+    raise exc from None
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpcore/_sync/connection_pool.py", line 236, in handle_request
+    response = connection.handle_request(
+        pool_request.request
+    )
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpcore/_sync/connection.py", line 101, in handle_request
+    raise exc
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpcore/_sync/connection.py", line 78, in handle_request
+    stream = self._connect(request)
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpcore/_sync/connection.py", line 124, in _connect
+    stream = self._network_backend.connect_tcp(**kwargs)
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpcore/_backends/sync.py", line 207, in connect_tcp
+    with map_exceptions(exc_map):
+         ~~~~~~~~~~~~~~^^^^^^^^^
+  File "/usr/lib/python3.14/contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpcore/_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: [Errno -3] Temporary failure in name resolution
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/murzik/projects/excusio/backend/routers/ai.py", line 25, in improve_cause_endpoint
+    return ImproveTextResponse(text=improve_cause(data.text))
+                                    ~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/home/murzik/projects/excusio/backend/ai_improve.py", line 55, in improve_cause
+    result = _chat_json(client, prompt)["text"]
+             ~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/home/murzik/projects/excusio/backend/ai_improve.py", line 37, in _chat_json
+    response = client.chat(chat)
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/gigachat/resources/chat.py", line 46, in __call__
+    return self._base_client._chat(payload)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/gigachat/retry.py", line 53, in wrapper
+    return func(self, *args, **kwargs)
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/gigachat/authentication.py", line 76, in wrapper
+    auth_client._update_token()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/gigachat/client.py", line 480, in _update_token
+    self._access_token = auth.auth_sync(
+                         ~~~~~~~~~~~~~~^
+        self._auth_client,
+        ^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        scope=self._settings.scope,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/gigachat/api/auth.py", line 63, in auth_sync
+    response = client.request(**kwargs)
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpx/_client.py", line 825, in request
+    return self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpx/_client.py", line 914, in send
+    response = self._send_handling_auth(
+        request,
+    ...<2 lines>...
+        history=[],
+    )
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpx/_client.py", line 942, in _send_handling_auth
+    response = self._send_handling_redirects(
+        request,
+        follow_redirects=follow_redirects,
+        history=history,
+    )
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpx/_client.py", line 979, in _send_handling_redirects
+    response = self._send_single_request(request)
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpx/_client.py", line 1014, in _send_single_request
+    response = transport.handle_request(request)
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpx/_transports/default.py", line 249, in handle_request
+    with map_httpcore_exceptions():
+         ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "/home/murzik/projects/excusio/venv/lib/python3.14/site-packages/httpx/_transports/default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: [Errno -3] Temporary failure in name resolution
+2026-12-25 15:54:05 | INFO     | ai_improve | AI-стилизация причины запрошена
+2026-12-25 15:54:06 | INFO     | httpx | HTTP Request: POST https://ngw.devices.sberbank.ru:9443/api/v2/oauth "HTTP/1.1 200 OK"
+2026-12-25 15:54:09 | INFO     | httpx | HTTP Request: POST https://api.giga.chat/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-25 15:54:09 | INFO     | ai_improve | AI-стилизация причины завершена
+2026-12-25 15:54:18 | INFO     | ai_improve | AI-стилизация действий запрошена
+2026-12-25 15:54:18 | INFO     | httpx | HTTP Request: POST https://ngw.devices.sberbank.ru:9443/api/v2/oauth "HTTP/1.1 200 OK"
+2026-12-25 15:54:19 | INFO     | httpx | HTTP Request: POST https://api.giga.chat/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-25 15:54:19 | INFO     | ai_improve | AI-стилизация действий завершена
+2026-12-25 15:54:22 | INFO     | routers.submit_explanation | Студент 5 отправляет объяснительную ids=[80, 81]
+2026-12-25 15:54:22 | INFO     | routers.submit_explanation | Объяснительная отправлена: student=5 ids=[80, 81] file=False
+2026-12-25 15:54:22 | INFO     | routers.student_explanations | Студент 5 запросил свои объяснительные
+2026-12-25 15:54:22 | INFO     | routers.student_explanations | Студент 5: найдено черновиков/отклонённых: 1
+2026-12-25 15:54:22 | INFO     | routers.student_explanations | Возвращено записей: 1
+2026-12-25 15:54:41 | INFO     | routers.head_auth | Вход зава: admin
+2026-12-25 15:54:41 | INFO     | routers.head_auth | Зав авторизован: id=1 login=admin
+2026-12-25 15:54:41 | INFO     | routers.admin_explanations | Зав admin запросил объяснительные на проверку
+2026-12-25 15:54:41 | INFO     | routers.admin_explanations | Найдено объяснительных: 2, групп: 1
+2026-12-25 15:54:41 | INFO     | routers.admin_explanations | Зав admin запросил объяснительные на проверку
+2026-12-25 15:54:41 | INFO     | routers.admin_explanations | Найдено объяснительных: 2, групп: 1
+2026-12-26 14:45:58 | INFO     | apscheduler.scheduler | Scheduler has been shut down
+2026-12-26 14:45:58 | INFO     | app | Планировщик синхронизации остановлен
+2026-12-26 14:45:59 | INFO     | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-12-26 14:45:59 | INFO     | apscheduler.scheduler | Added job "scheduled_sync_job" to job store "default"
+2026-12-26 14:45:59 | INFO     | apscheduler.scheduler | Scheduler started
+2026-12-26 14:45:59 | INFO     | app | Планировщик синхронизации запущен
+2026-12-26 14:46:00 | INFO     | apscheduler.scheduler | Scheduler has been shut down
+2026-12-26 14:46:00 | INFO     | app | Планировщик синхронизации остановлен
+2026-12-26 14:46:01 | INFO     | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-12-26 14:46:01 | INFO     | apscheduler.scheduler | Added job "scheduled_sync_job" to job store "default"
+2026-12-26 14:46:01 | INFO     | apscheduler.scheduler | Scheduler started
+2026-12-26 14:46:01 | INFO     | app | Планировщик синхронизации запущен
+2026-12-26 14:46:06 | INFO     | apscheduler.scheduler | Scheduler has been shut down
+2026-12-26 14:46:06 | INFO     | app | Планировщик синхронизации остановлен
+2026-12-26 14:46:07 | INFO     | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-12-26 14:46:07 | INFO     | apscheduler.scheduler | Added job "scheduled_sync_job" to job store "default"
+2026-12-26 14:46:07 | INFO     | apscheduler.scheduler | Scheduler started
+2026-12-26 14:46:07 | INFO     | app | Планировщик синхронизации запущен
+2026-12-27 01:03:09 | WARNING  | apscheduler.executors.default | Run time of job "scheduled_sync_job (trigger: cron[hour='0', minute='0'], next run at: 2026-12-27 00:00:00 +05)" was missed by 1:03:09.393294
+2026-12-27 02:39:01 | INFO     | routers.student_auth | Вход студента: student1 (мок)
+2026-12-27 02:39:01 | INFO     | routers.student_auth | Студент авторизован: id=5 name=Иванов Иван Иванович
+2026-12-27 02:39:02 | INFO     | routers.student_explanations | Студент 5 запросил свои объяснительные
+2026-12-27 02:39:02 | INFO     | routers.student_explanations | Студент 5: найдено черновиков/отклонённых: 1
+2026-12-27 02:39:02 | INFO     | routers.student_explanations | Возвращено записей: 1
+2026-12-27 02:39:02 | INFO     | routers.student_explanations | Студент 5 запросил свои объяснительные
+2026-12-27 02:39:02 | INFO     | routers.student_explanations | Студент 5: найдено черновиков/отклонённых: 1
+2026-12-27 02:39:02 | INFO     | routers.student_explanations | Возвращено записей: 1
+2026-12-27 02:41:04 | INFO     | routers.head_auth | Вход зава: admin
+2026-12-27 02:41:04 | INFO     | routers.head_auth | Зав авторизован: id=1 login=admin
+2026-12-27 02:41:04 | INFO     | routers.admin_explanations | Зав admin запросил объяснительные на проверку
+2026-12-27 02:41:04 | INFO     | routers.admin_explanations | Найдено объяснительных: 2, групп: 1
+2026-12-27 02:41:04 | INFO     | routers.admin_explanations | Зав admin запросил объяснительные на проверку
+2026-12-27 02:41:04 | INFO     | routers.admin_explanations | Найдено объяснительных: 2, групп: 1
+2026-12-27 03:44:18 | INFO     | apscheduler.scheduler | Scheduler has been shut down
+2026-12-27 03:44:18 | INFO     | app | Планировщик синхронизации остановлен
+2026-12-27 03:44:19 | INFO     | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-12-27 03:44:19 | INFO     | apscheduler.scheduler | Added job "scheduled_sync_job" to job store "default"
+2026-12-27 03:44:19 | INFO     | apscheduler.scheduler | Scheduler started
+2026-12-27 03:44:19 | INFO     | app | Планировщик синхронизации запущен
+2026-12-27 03:45:46 | INFO     | apscheduler.scheduler | Scheduler has been shut down
+2026-12-27 03:45:46 | INFO     | app | Планировщик синхронизации остановлен
+2026-12-27 03:45:47 | INFO     | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-12-27 03:45:47 | INFO     | apscheduler.scheduler | Added job "scheduled_sync_job" to job store "default"
+2026-12-27 03:45:47 | INFO     | apscheduler.scheduler | Scheduler started
+2026-12-27 03:45:47 | INFO     | app | Планировщик синхронизации запущен
+2026-12-27 03:45:59 | INFO     | apscheduler.scheduler | Scheduler has been shut down
+2026-12-27 03:45:59 | INFO     | app | Планировщик синхронизации остановлен
+2026-12-27 03:46:01 | INFO     | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-12-27 03:46:01 | INFO     | apscheduler.scheduler | Added job "scheduled_sync_job" to job store "default"
+2026-12-27 03:46:01 | INFO     | apscheduler.scheduler | Scheduler started
+2026-12-27 03:46:01 | INFO     | app | Планировщик синхронизации запущен
+2026-12-27 03:47:19 | INFO     | routers.get_skip | Ручная синхронизация запущена
+2026-12-27 03:47:19 | INFO     | routers.get_skip | Синхронизация: режим моков, записей=5
+2026-12-27 03:47:19 | INFO     | routers.get_skip | Обработано записей: 5, добавлено: 5, пропущено (дубли): 0
+2026-12-27 03:47:19 | INFO     | routers.get_skip | Синхронизация завершена: {'added': 5}
+2026-12-27 03:47:31 | INFO     | routers.student_auth | Вход студента: studen1 (мок)
+2026-12-27 03:47:31 | WARNING  | routers.student_auth | Неудачный вход студента (мок): studen1
+2026-12-27 03:47:35 | INFO     | routers.student_auth | Вход студента: student1 (мок)
+2026-12-27 03:47:35 | INFO     | routers.student_auth | Студент авторизован: id=5 name=Иванов Иван Иванович
+2026-12-27 03:47:36 | INFO     | routers.student_explanations | Студент 5 запросил свои объяснительные
+2026-12-27 03:47:36 | INFO     | routers.student_explanations | Студент 5: найдено черновиков/отклонённых: 3
+2026-12-27 03:47:36 | INFO     | routers.student_explanations | Возвращено записей: 3
+2026-12-27 03:47:36 | INFO     | routers.student_explanations | Студент 5 запросил свои объяснительные
+2026-12-27 03:47:36 | INFO     | routers.student_explanations | Студент 5: найдено черновиков/отклонённых: 3
+2026-12-27 03:47:36 | INFO     | routers.student_explanations | Возвращено записей: 3

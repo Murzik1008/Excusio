@@ -2,7 +2,7 @@ from fastapi import APIRouter, Depends, HTTPException, status
 from sqlalchemy.orm import Session
 import logging
 from database import get_db
-from models.Head_of_department import Head_of_department
+from models.Head_of_department import HeadOfDepartment
 from auth.core import verify_password, create_access_token
 from schemas.auth import LoginRequest, TokenResponse  
 
@@ -18,7 +18,7 @@ router = APIRouter(prefix="/auth", tags=["Authentication"])
                  })
 def login(data: LoginRequest, db: Session = Depends(get_db)):
     logger.info("Вход зава: %s", data.login)
-    head = db.query(Head_of_department).filter(Head_of_department.login == data.login).first()
+    head = db.query(HeadOfDepartment).filter(HeadOfDepartment.login == data.login).first()
     
     if not head or not verify_password(data.password, head.has_password):
         logger.warning("Неудачный вход зава: %s", data.login)

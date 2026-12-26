@@ -21,7 +21,6 @@ export function LoginPage() {
     e.preventDefault();
     e.stopPropagation();
 
-    // Проверка по конкретным полям
     if (!login.trim()) {
       setError('Введите логин');
       return;

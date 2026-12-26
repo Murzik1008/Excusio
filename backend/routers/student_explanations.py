@@ -33,6 +33,7 @@ def get_my_drafts(
         Explanatory.id_student == student_id,
         Explanatory.status.in_([ExplanationStatus.DRAFT, ExplanationStatus.REJECTED]),
     ).all()
+    logger.info("Студент %s: найдено черновиков/отклонённых: %d", student_id, len(drafts))
 
     result = []
     for draft in drafts:
@@ -54,9 +55,7 @@ def get_my_drafts(
                     discipline_name = data.get("disciplineName", "Неизвестно")
                     absence_date = data.get("date", "Неизвестно")
                 else:
-                    logger.warning(
-                        "Schedule вернул %s для id_pari=%s", resp.status_code, draft.id_pari
-                    )
+                    logger.warning("Schedule вернул %s для id_pari=%s", resp.status_code, draft.id_pari)
             except httpx.RequestError as e:
                 logger.error("Ошибка запроса к Schedule (id_pari=%s): %s", draft.id_pari, e)
 

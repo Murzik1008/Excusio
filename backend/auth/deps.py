@@ -4,14 +4,14 @@ from sqlalchemy.orm import Session
 from typing import Dict, Any
 from database import get_db
 from auth.core import decode_token  
-from models.Head_of_department import Head_of_department
+from models.Head_of_department import HeadOfDepartment
 
 security = HTTPBearer()
 
 def get_current_head(
     credentials: HTTPAuthorizationCredentials = Depends(security),
     db: Session = Depends(get_db)
-) -> Head_of_department:
+) -> HeadOfDepartment:
     token = credentials.credentials
     credentials_exception = HTTPException(
         status_code=status.HTTP_401_UNAUTHORIZED,
@@ -27,8 +27,8 @@ def get_current_head(
     if not isinstance(login, str):  
         raise credentials_exception
 
-    head = db.query(Head_of_department
-                    ).filter(Head_of_department.login == login).first()
+    head = db.query(HeadOfDepartment
+                    ).filter(HeadOfDepartment.login == login).first()
     if head is None:
         raise credentials_exception
 
